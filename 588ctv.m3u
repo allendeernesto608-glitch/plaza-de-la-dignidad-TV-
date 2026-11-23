@@ -1,1 +1,1178 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="AMC HD" group-title="Cine / Películas",AMC HD
+http://190.108.83.69:8000/play/a033/index.m3u8
+#EXTINF:-1 tvg-name="ATV" group-title="Cine / Películas",ATV
+http://190.108.83.69:8000/play/a019/index.m3u8
+#EXTINF:-1 tvg-name="Cinecanal HD" group-title="Cine / Películas",Cinecanal HD
+http://190.108.83.69:8000/play/a048/index.m3u8
+#EXTINF:-1 tvg-name="Cinemax" group-title="Cine / Películas",Cinemax
+http://190.108.83.69:8000/play/a06s/index.m3u8
+#EXTINF:-1 tvg-name="FX HD" group-title="Cine / Películas",FX HD
+http://190.108.83.69:8000/play/a04i/index.m3u8
+#EXTINF:-1 tvg-name="G- IP WEST" group-title="Rakuten TV",G- IP WEST
+http://190.108.83.69:8000/play/a0c9/index.m3u8
+#EXTINF:-1 tvg-name="HBO HD" group-title="Cine / Películas",HBO HD
+http://190.108.83.69:8000/play/a035/index.m3u8
+#EXTINF:-1 tvg-name="HBO MUNDI" group-title="Cine / Películas",HBO MUNDI
+http://190.108.83.69:8000/play/a01h/index.m3u8
+#EXTINF:-1 tvg-name="HBO POP HD" group-title="Cine / Películas",HBO POP HD
+http://190.108.83.69:8000/play/a03k/index.m3u8
+#EXTINF:-1 tvg-name="HBO Plus" group-title="Cine / Películas",HBO Plus
+http://190.108.83.69:8000/play/a06b/index.m3u8
+#EXTINF:-1 tvg-name="HBO Signature" group-title="Cine / Películas",HBO Signature
+http://190.108.83.69:8000/play/a01g/index.m3u8
+#EXTINF:-1 tvg-name="HBO XTREME HD" group-title="Cine / Películas",HBO XTREME HD
+http://190.108.83.69:8000/play/a03y/index.m3u8
+#EXTINF:-1 tvg-name="R CHARAPA TV" group-title="Cine / Películas",R CHARAPA TV
+http://190.108.83.69:8000/play/a067/index.m3u8
+#EXTINF:-1 tvg-name="R UCAYALINA TV" group-title="Cine / Películas",R UCAYALINA TV
+http://190.108.83.69:8000/play/a060/index.m3u8
+#EXTINF:-1 tvg-name="STAR CHANNEL HD" group-title="Cine / Películas",STAR CHANNEL HD
+http://190.108.83.69:8000/play/a04j/index.m3u8
+#EXTINF:-1 tvg-name="Sony HD" group-title="Cine / Películas",Sony HD
+http://190.108.83.69:8000/play/a04a/index.m3u8
+#EXTINF:-1 tvg-name="Sony Movies" group-title="Cine / Películas",Sony Movies
+http://190.108.83.69:8000/play/a08j/index.m3u8
+#EXTINF:-1 tvg-name="Space HD" group-title="Cine / Películas",Space HD
+http://190.108.83.69:8000/play/a04e/index.m3u8
+#EXTINF:-1 tvg-name="Studio Universal HD" group-title="Cine / Películas",Studio Universal HD
+http://190.108.83.69:8000/play/a074/index.m3u8
+#EXTINF:-1 tvg-name="Warner Channel HD" group-title="Cine / Películas",Warner Channel HD
+http://190.108.83.69:8000/play/a04b/index.m3u8
+#EXTINF:-1 tvg-name="Willax" group-title="Cine / Películas",Willax
+http://190.108.83.69:8000/play/a07t/index.m3u8
+#EXTINF:-1 tvg-name="Cine Sony" group-title="Cine / Películas",Cine Sony
+https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
+#EXTINF:-1 tvg-name="Warner TV HD" group-title="Cine / Películas",Warner TV HD
+http://181.78.79.131:8000/play/a0pz
+#EXTINF:-1 tvg-name="Space HD" group-title="Cine / Películas",Space HD
+http://181.78.79.131:8000/play/a0q2
+#EXTINF:-1 tvg-name="HBO Xtreme HD" group-title="Cine / Películas",HBO Xtreme HD
+http://181.78.79.131:8000/play/a0qy
+#EXTINF:-1 tvg-name="Cinecanal" group-title="Cine / Películas",Cinecanal
+http://181.78.79.131:8000/play/a0pp
+#EXTINF:-1 tvg-name="TV Quellon" group-title="Cine / Películas",TV Quellon
+https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Cosmos TV" group-title="Cine / Películas",Cosmos TV
+https://canaletaplus.com:3922/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="Mega Cine TV" group-title="Cine / Películas",Mega Cine TV
+https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
+#EXTINF:-1 tvg-name="Infinita TV" group-title="Cine / Películas",Infinita TV
+https://s2.tvdatta.com:3753/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="Andes TV" group-title="Cine / Películas",Andes TV
+https://live-evg7.tv360.bitel.com.pe/bitel/andestvSRT/playlist.m3u8
+#EXTINF:-1 tvg-name="Cine ventuda" group-title="Cine / Películas",Cine ventuda
+https://jmp2.uk/plu-60fb2f47c133270007327375.m3u8
+#EXTINF:-1 tvg-name="Red America" group-title="Cine / Películas",Red America
+https://edge.enhdtv.com/redamerica/index.m3u8
+#EXTINF:-1 tvg-name="Neo TV" group-title="Cine / Películas",Neo TV
+https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Cine accion" group-title="Cine / Películas",Cine accion
+https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
+#EXTINF:-1 tvg-name="Cine" group-title="Cine / Películas",Cine
+https://jmp2.uk/plu-5cf96b1c4f1ca3f0629f4bf0.m3u8
+#EXTINF:-1 tvg-name="Cine Premier" group-title="Cine / Películas",Cine Premier
+https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8
+#EXTINF:-1 tvg-name="Cine Adrenalina" group-title="Cine / Películas",Cine Adrenalina
+https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8
+#EXTINF:-1 tvg-name="Emocion TV" group-title="Cine / Películas",Emocion TV
+https://v1.tustreaming.cl/emociontv/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Metro TV" group-title="Cine / Películas",Metro TV
+https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
+#EXTINF:-1 tvg-name="Folklore tv" group-title="Cine / Películas",Folklore tv
+https://play.folkloretv.pe/StreamSD/index.m3u8
+#EXTINF:-1 tvg-name="Clasicos TV" group-title="Cine / Películas",Clasicos TV
+https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="Enfoque Digital TV" group-title="Cine / Películas",Enfoque Digital TV
+https://5eaccbab48461.streamlock.net:1936/8074/8074/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Autonoma TV" group-title="Cine / Películas",Autonoma TV
+https://wifispeed.trapemn.tv:1936/comunales/autonoma-tv/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Retro Club" group-title="Cine / Películas",Retro Club
+https://video08.logicahost.com.br/retroclub/retroclub/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-name="Aguila TV" group-title="Cine / Películas",Aguila TV
+https://fox.hostlagarto.com:8081/aguilatv/playlist.m3u8
+#EXTINF:-1 tvg-name="Autonoma" group-title="Cine / Películas",Autonoma
+https://wifispeed.trapemn.tv:1936/comunales/autonoma-tv/playlist.m3u8
+#EXTINF:-1 tvg-name="NexTV" group-title="Cine / Películas",NexTV
+https://edge.enhdtv.com/nexthd/index.m3u8
+#EXTINF:-1 tvg-name="Jupiter La melinka" group-title="Cine / Películas",Jupiter La melinka
+https://v1.tustreaming.cl/melinkana/index.m3u8
+#EXTINF:-1 tvg-name="80" group-title="Música",80
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-name="Metro TV" group-title="Cine / Películas",Metro TV
+https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
+#EXTINF:-1 tvg-name="Autentica TV" group-title="Cine / Películas",Autentica TV
+https://live.obslivestream.com/autenticatvmux/index.m3u8
+#EXTINF:-1 tvg-name="HBO Xtreme" group-title="Cine / Películas",HBO Xtreme
+http://181.78.79.131:8000/play/a0qy
+#EXTINF:-1 tvg-name="Space" group-title="Cine / Películas",Space
+http://181.78.79.131:8000/play/a0q2
+#EXTINF:-1 tvg-name="Beetme" group-title="Cine / Películas",Beetme
+http://181.78.8.199:8000/play/a0ga/index.m3u8
+#EXTINF:-1 tvg-name="Cinecanal HD" group-title="Cine / Películas",Cinecanal HD
+http://38.190.100.202:8000/play/a021/index.m3u8
+#EXTINF:-1 tvg-name="Cinemax" group-title="Cine / Películas",Cinemax
+http://38.190.100.202:8000/play/a02f/index.m3u8
+#EXTINF:-1 tvg-name="FOLKLORE TV" group-title="Cine / Películas",FOLKLORE TV
+http://38.190.100.202:8000/play/a05i/index.m3u8
+#EXTINF:-1 tvg-name="FX HD" group-title="Cine / Películas",FX HD
+http://38.190.100.202:8000/play/a029/index.m3u8
+#EXTINF:-1 tvg-name="Golden HD" group-title="Cine / Películas",Golden HD
+http://38.190.100.202:8000/play/a038/index.m3u8
+#EXTINF:-1 tvg-name="Golden Premiere 2 HD" group-title="Cine / Películas",Golden Premiere 2 HD
+http://38.190.100.202:8000/play/a047/index.m3u8
+#EXTINF:-1 tvg-name="Golden Premiere HD" group-title="Cine / Películas",Golden Premiere HD
+http://38.190.100.202:8000/play/a046/index.m3u8
+#EXTINF:-1 tvg-name="HBO Mundi" group-title="Cine / Películas",HBO Mundi
+http://38.190.100.202:8000/play/a07q/index.m3u8
+#EXTINF:-1 tvg-name="HBO POP HD" group-title="Cine / Películas",HBO POP HD
+http://38.190.100.202:8000/play/a017/index.m3u8
+#EXTINF:-1 tvg-name="HBO Plus HD" group-title="Cine / Películas",HBO Plus HD
+http://38.190.100.202:8000/play/a04e/index.m3u8
+#EXTINF:-1 tvg-name="HBO Signature" group-title="Cine / Películas",HBO Signature
+http://38.190.100.202:8000/play/a06r/index.m3u8
+#EXTINF:-1 tvg-name="HBO Xtreme HD" group-title="Cine / Películas",HBO Xtreme HD
+http://38.190.100.202:8000/play/a01d/index.m3u8
+#EXTINF:-1 tvg-name="HBO2 HD" group-title="Cine / Películas",HBO2 HD
+http://38.190.100.202:8000/play/a04d/index.m3u8
+#EXTINF:-1 tvg-name="History 2" group-title="Documentales",History 2
+http://38.190.100.202:8000/play/a05v/index.m3u8
+#EXTINF:-1 tvg-name="History Channel HD" group-title="Documentales",History Channel HD
+http://38.190.100.202:8000/play/a01y/index.m3u8
+#EXTINF:-1 tvg-name="Multipremier" group-title="Cine / Películas",Multipremier
+http://38.190.100.202:8000/play/a04u/index.m3u8
+#EXTINF:-1 tvg-name="Sony HD" group-title="Cine / Películas",Sony HD
+http://38.190.100.202:8000/play/a022/index.m3u8
+#EXTINF:-1 tvg-name="Space HD" group-title="Cine / Películas",Space HD
+http://38.190.100.202:8000/play/a026/index.m3u8
+#EXTINF:-1 tvg-name="Star Channel HD" group-title="Cine / Películas",Star Channel HD
+http://38.190.100.202:8000/play/a02a/index.m3u8
+#EXTINF:-1 tvg-name="Studio Universal HD" group-title="Cine / Películas",Studio Universal HD
+http://38.190.100.202:8000/play/a03d/index.m3u8
+#EXTINF:-1 tvg-name="TCM" group-title="Cine / Películas",TCM
+http://38.190.100.202:8000/play/a07c/index.m3u8
+#EXTINF:-1 tvg-name="TNT HD" group-title="Cine / Películas",TNT HD
+http://38.190.100.202:8000/play/a020/index.m3u8
+#EXTINF:-1 tvg-name="WEST TV" group-title="Rakuten TV",WEST TV
+http://38.190.100.202:8000/play/a06f/index.m3u8
+#EXTINF:-1 tvg-name="Warner TV HD" group-title="Cine / Películas",Warner TV HD
+http://38.190.100.202:8000/play/a023/index.m3u8
+#EXTINF:-1 tvg-name="Dreiko TV" group-title="Animation",Dreiko TV
+https://cloudvideo.servers10.com:8081/8020/index.m3u8
+#EXTINF:-1 tvg-name="Ent Channel" tvg-logo="https://static.elektamedia.com/ch/entch.png" group-title="Cine / Películas",Ent Channel
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-name="Ent Family" tvg-logo="https://static.elektamedia.com/ch/entf.png" group-title="Cine / Películas",Ent Family
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="MagicKids.ar@SD" tvg-name="Magic Kids" tvg-logo="https://i.imgur.com/CMImqQY.png" group-title="Animation",Magic Kids
+https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
+#EXTINF:-1 tvg-name="CINE PREMIUM" group-title="CINE",CINE PREMIUM
+http://181.78.12.119:16123/play/ch49/index.m3u8
+#EXTINF:-1 tvg-name="CINE FAMILIAR" group-title="CINE",CINE FAMILIAR
+http://181.78.12.119:16123/play/ch52/index.m3u8
+#EXTINF:-1 tvg-name="NITRO HD" group-title="CINE",NITRO HD
+http://205.235.6.29:8000/play/a0xw/index.m3u8?hls
+#EXTINF:-1 tvg-name="FMH MOVIES" group-title="CINE",FMH MOVIES
+http://38.210.3.64:8090/play/a0gl/index.m3u8
+#EXTINF:-1 tvg-name="FMH FAMILY" group-title="CINE",FMH FAMILY
+http://38.210.3.64:8090/play/a0gj/index.m3u8
+#EXTINF:-1 tvg-name="FMH KIDS" group-title="CINE",FMH KIDS
+http://38.210.3.64:8090/play/a0gk/index.m3u8
+#EXTINF:-1 tvg-name="HBO FAMILY" group-title="CINE",HBO FAMILY
+http://190.61.101.11:7050/play/a051/index.m3u8?hls
+#EXTINF:-1 tvg-name="HBO PLUS" group-title="CINE",HBO PLUS
+http://190.61.101.11:7050/play/a050/index.m3u8?hls
+#EXTINF:-1 tvg-name="HBO XTREME HD" group-title="CINE",HBO XTREME HD
+http://181.78.79.131:8000/play/a0qy
+#EXTINF:-1 tvg-name="SPACE HD" group-title="CINE",SPACE HD
+http://181.78.79.131:8000/play/a0q2
+#EXTINF:-1 tvg-name="WARNER HD" group-title="CINE",WARNER HD
+http://181.78.79.131:8000/play/a0pz
+#EXTINF:-1 tvg-name="SONY CINE" group-title="CINE",SONY CINE
+https://a-cdn.klowdtv.com/803B48A/a-klowdtv.com/live1/cine_720p/chunks.m3u8
+#EXTINF:-1 tvg-name="ENT FAMILY" group-title="Cine / Películas",ENT FAMILY
+https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="ENT CHANNEL" group-title="Cine / Películas",ENT CHANNEL
+https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="CINECANAL" group-title="Cine / Películas",CINECANAL
+http://181.78.79.131:8000/play/a0pp
+#EXTINF:-1 tvg-name="A&E HD" group-title="Cine / Películas",A&E HD
+http://181.78.79.131:8000/play/a0mt
+#EXTINF:-1 tvg-name="CVM ESTRENOS" group-title="CINE",CVM ESTRENOS
+http://38.137.192.250:8000/play/fe2s
+#EXTINF:-1 tvg-name="CVM PELICULAS" group-title="CINE",CVM PELICULAS
+http://38.137.192.250:8000/play/okok
+#EXTINF:-1 tvg-name="CVM SERIES" group-title="CINE",CVM SERIES
+http://38.137.192.250:8000/play/cvmseries
+#EXTINF:-1 tvg-name="VISION TV" group-title="Cine / Películas",VISION TV
+https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
+#EXTINF:-1 tvg-name="LOVE THEPLANET" group-title="Documentales",LOVE THEPLANET
+https://amg01821-lovetvchannels-lovetheplanetsp-tivify-tivify-vycsr.amagi.tv/1080p/index.m3u8
+#EXTINF:-1 tvg-name="HISTORY 2" group-title="Documentales",HISTORY 2
+http://181.78.12.119:16123/play/a0da/index.m3u8
+#EXTINF:-1 tvg-name="National Geographic HD" group-title="Documentales",National Geographic HD
+http://138.121.15.230:9002/NAT-GEO/index.m3u8
+#EXTINF:-1 tvg-name="BEST CLASICOS" group-title="Cine / Películas",BEST CLASICOS
+https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="MEGA CINE" group-title="Cine / Películas",MEGA CINE
+https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
+#EXTINF:-1 tvg-name="Grjngo Western" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/adf6b2f1-7802-449a-a5ea-627a68bfb0c7.jpeg" group-title="Rakuten TV",Grjngo Western
+https://86ebcafef90e449fbb9439c196e7d149.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-es_GrjngoPeliculasDelOeste-1/playlist.m3u8
+#EXTINF:-1 tvg-name="Cine Sony" tvg-logo="https://i.imgur.com/bZWoDTg.png" group-title="CINE PREMIUM",Cine Sony
+https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
+#EXTINF:-1 tvg-name="ENT Channel" tvg-logo="https://static.elektamedia.com/ch/entch.png" group-title="Cine / Películas",ENT Channel
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-name="ENT Family" tvg-logo="https://static.elektamedia.com/ch/entf.png" group-title="Cine / Películas",ENT Family
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-name="NEO TV Digital -No 24/7-" tvg-logo="https://i.imgur.com/Xtu85tb.png" group-title="Cine / Películas",NEO TV Digital -No 24/7-
+https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
+#EXTINF:-1 tvg-name="Gen TV" tvg-logo="https://i.imgur.com/qGddRW4.png" group-title="Cine / Películas",Gen TV
+https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
+#EXTINF:-1 tvg-name="FMTV Mundo (Cadena Internacional)" tvg-logo="https://i.postimg.cc/N09XXSpN/1125-294x165-FFFFFF.png" group-title="Cine / Películas",FMTV Mundo (Cadena Internacional)
+https://s2.tvdatta.com:3307/live/fmtvmatrizlive.m3u8
+#EXTINF:-1 tvg-name="Codigo TV (Rep. Dominicana)" tvg-logo="https://imgur.com/DbjywI3.png" group-title="Cine / Películas",Codigo TV (Rep. Dominicana)
+https://edge.essastream.com/codigotv/index.m3u8
+#EXTINF:-1 tvg-name="Exito Multimedia (Paraguay)" tvg-logo="https://i.ibb.co/Ps0Z6mkD/Exito-Multimedia.png" group-title="Cine / Películas",Exito Multimedia (Paraguay)
+https://edge.enhdtv.com/exitotv/index.m3u8
+#EXTINF:-1 tvg-name="Xtra TV (Rep. Dominicana)" tvg-logo="https://i.ibb.co/LdGZ8hkg/xtra-tv.png" group-title="Cine / Películas",Xtra TV (Rep. Dominicana)
+https://edge.essastream.com/xtratv/index.m3u8
+#EXTINF:-1 tvg-name="Imagen Universal (Rep. Dominicana)" tvg-logo="https://i.imgur.com/DP6HmDV.png" group-title="Cine / Películas",Imagen Universal (Rep. Dominicana)
+https://imagenuniversaltv.net:3771/live/iutvlive.m3u8
+#EXTINF:-1 tvg-name="Ready TV (La Vega, Rep. Dominicana)" tvg-logo="https://i.imgur.com/ZONPQhR.png" group-title="Cine / Películas",Ready TV (La Vega, Rep. Dominicana)
+https://streaming.telecablecentral.com.do/ReadyTV/ReadyHD/playlist.m3u8
+#EXTINF:-1 tvg-name="Next HD" tvg-logo="https://i.imgur.com/c2rF3SS.png" group-title="Cine / Películas",Next HD
+https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
+#EXTINF:-1 tvg-name="Metro TV -No 24/7-" tvg-logo="https://i.imgur.com/7f7M7zl.png" group-title="Cine / Películas",Metro TV -No 24/7-
+https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
+#EXTINF:-1 tvg-name="Nitida TV" tvg-logo="https://i.imgur.com/z9JkxcM.png" group-title="Cine / Películas",Nitida TV
+https://vs20.live.opencaster.com/bznudxxdtppv/index.m3u8
+#EXTINF:-1 tvg-name="MiTV" tvg-logo="https://i.imgur.com/sgrEt9z.png" group-title="Cine / Películas",MiTV
+https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8
+#EXTINF:-1 tvg-name="Vos y TV (Ecuador) [Not 24/7]" tvg-logo="https://i.imgur.com/294FDCB.png" group-title="Cine / Películas",Vos y TV (Ecuador) [Not 24/7]
+https://cloud37.ecuatel.com/vostv/live/manifest.m3u8
+#EXTINF:-1 tvg-name="Mega Cine TV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/2893-294x165-FFFFFF.jpg" group-title="Cine / Películas",Mega Cine TV
+https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
+#EXTINF:-1 tvg-name="HBO Plus HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Cine / Películas",HBO Plus HD
+http://190.61.101.11:7050/play/a050/index.m3u8?hls
+#EXTINF:-1 tvg-name="HBO Family HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="Cine / Películas",HBO Family HD
+http://190.61.101.11:7050/play/a051/index.m3u8?hls
+#EXTINF:-1 tvg-name="HBO Xtreme HD" tvg-logo="https://www.vertvcable.com/wp-content/uploads/2022/02/hboextreme.jpg" group-title="Cine / Películas",HBO Xtreme HD
+http://190.61.101.11:7050/play/a052/index.m3u8?hls
+#EXTINF:-1 tvg-name="Warner Channel HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="Cine / Películas",Warner Channel HD
+http://190.61.101.11:7050/play/a078/index.m3u8?hls
+#EXTINF:-1 tvg-name="Sarapiquí TV (Heredia)" tvg-logo="https://i.imgur.com/obTnd32.png" group-title="Cine / Películas",Sarapiquí TV (Heredia)
+http://tiquiciatv.com:1935/stv/web/playlist.m3u8
+#EXTINF:-1 tvg-name="360 RFTV (San José)" tvg-logo="https://i.imgur.com/EBtgnxR.png" group-title="Cine / Películas",360 RFTV (San José)
+https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
+#EXTINF:-1 tvg-name="Nativa TV Satipo [No 24/7] (Junín)" tvg-logo="https://i.imgur.com/ScCAgGB.png" group-title="Cine / Películas",Nativa TV Satipo [No 24/7] (Junín)
+https://7.innovatestream.pe:19360/nativatv/nativatv.m3u8
+#EXTINF:-1 tvg-name="Teleselva [No 24/7] (Satipo - Junín)" tvg-logo="https://i.imgur.com/cu7hTn8.png" group-title="Cine / Películas",Teleselva [No 24/7] (Satipo - Junín)
+https://7.innovatestream.pe:19360/tvnoticiassatipo/tvnoticiassatipo.m3u8
+#EXTINF:-1 tvg-name="Tele Uno (Costa Rica)" tvg-logo="https://i.imgur.com/eRwYxc2.png" group-title="Cine / Películas",Tele Uno (Costa Rica)
+http://tv.teleunotv.cr:1935/TVUNO/TVUNO/playlist.m3u8
+#EXTINF:-1 tvg-name="Cosmos TV (Formosa / Argentina)" tvg-logo="https://i.postimg.cc/tRxHc5MZ/Diseno-sin-titulo(9).png" group-title="Cine / Películas",Cosmos TV (Formosa / Argentina)
+https://canaletaplus.com:3922/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="UPEA TV (El Alto)" tvg-logo="https://tvadmin.upea.bo/storage/imagenes_institucion/imagen_institucion_66cd025754fcb.png" group-title="Cine / Películas",UPEA TV (El Alto)
+https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8
+#EXTINF:-1 tvg-name="Canal Telemax RD (República Dominicana)" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/2812-294x165-FFFFFF.jpg" group-title="Cine / Películas",Canal Telemax RD (República Dominicana)
+https://edge.essastream.com/telemax/index.m3u8
+#EXTINF:-1 tvg-name="Mi Televisión" tvg-logo="https://www.mi-television.com/img/logo_100_2024.png" group-title="Cine / Películas",Mi Televisión
+https://mitv.getstreamhosting.com:1936/live/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Retro TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f6/RetroTV_logo.png" group-title="Cine / Películas",Retro TV
+https://stream.enlineatv.net/hls/retrotv/1_2/index.m3u8
+#EXTINF:-1 tvg-name="Mi Turno TV (Rep. Dominicana)" tvg-logo="https://imgur.com/uODDaEY.png" group-title="Cine / Películas",Mi Turno TV (Rep. Dominicana)
+https://video.udwn.net:19360/miturnotv/miturnotv.m3u8
+#EXTINF:-1 tvg-id="ESBC2700002LO" tvg-name="Grjngo - Películas Del Oeste" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700002LO_20260310T031628SQUARE.png" group-title="Rakuten TV",Grjngo - Películas Del Oeste
+https://jmp2.uk/stvp-ESBC2700002LO
+#EXTINF:-1 tvg-id="ES2300005G7" tvg-name="Cine Western" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2300005G7_20260127T040149SQUARE.png" group-title="Rakuten TV",Cine Western
+https://jmp2.uk/stvp-ES2300005G7
+#EXTINF:-1 tvg-name="AMC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Cine / Películas",AMC
+http://190.61.101.11:7050/play/a07z/index.m3u8?hls
+#EXTINF:-1 tvg-name="MaxiVision TV (Argentina)" tvg-logo="https://i.postimg.cc/8CjY6k8p/Diseno-sin-titulo(10).png" group-title="Cine / Películas",MaxiVision TV (Argentina)
+https://video03.logicahost.com.br/maxivisiontv/maxivisiontv/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal CHD (Colombia)" tvg-logo="https://i.imgur.com/cNv1MPs.jpeg" group-title="Cine / Películas",Canal CHD (Colombia)
+https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
+#EXTINF:-1 tvg-name="Coral TV (Bolivia)" tvg-logo="https://i.ibb.co/xDrc5MD/CORALTv.png" group-title="Cine / Películas",Coral TV (Bolivia)
+https://tv.mediacp.eu:8081/coraltv/index.m3u8
+#EXTINF:-1 tvg-name="Orbit TV (Rep. Dominicana)[No 24/7]" tvg-logo="https://i.ibb.co/G3GhhYgT/Orbit-TVHD.png" group-title="Cine / Películas",Orbit TV (Rep. Dominicana)[No 24/7]
+https://edge.essastream.com/orbittv/index.m3u8
+#EXTINF:-1 tvg-name="Tiguerito TV (Rep. Dominicana)" tvg-logo="https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg" group-title="Animation",Tiguerito TV (Rep. Dominicana)
+https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
+#EXTINF:-1 tvg-name="Pitufo TV (ES)" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD130000205_20241022T050609SQUARE.png" group-title="Animation",Pitufo TV (ES)
+https://jmp2.uk/stvp-ESBD130000205
+#EXTINF:-1 tvg-name="Totalmusic 80s (Internacional)" tvg-logo="https://static.elektamedia.com/ch/tmc_80s.png" group-title="Música",Totalmusic 80s (Internacional)
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-name="VEVO Retro (Internacional)" tvg-logo="https://i.imgur.com/H1Aap4E.png" group-title="Música",VEVO Retro (Internacional)
+https://dh732bpen9wqx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xpcm3pisx9sj8/VevoRetro_ES.m3u8
+#EXTINF:-1 tvg-name="Vintage Music (Costa Rica)" tvg-logo="https://i.imgur.com/KImqYnN.jpeg" group-title="Música",Vintage Music (Costa Rica)
+https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
+#EXTINF:-1 tvg-name="VClassic TV (Chile)" tvg-logo="https://i.imgur.com/WIACJSy.png" group-title="Música",VClassic TV (Chile)
+https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8
+#EXTINF:-1 tvg-name="Antena Music (Chile)" tvg-logo="https://i.postimg.cc/KjRXJcLY/antena3-icon-orange.png" group-title="Música",Antena Music (Chile)
+https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
+#EXTINF:-1 tvg-name="Cine | Familiar (LATAM)" tvg-logo="https://i.postimg.cc/sfBKkyPg/cine-familiar.jpg" group-title="CINE PREMIUM",Cine | Familiar (LATAM)
+http://181.78.23.26:45000/play/a03u
+#EXTINF:-1 tvg-name="Cine | Premium (LATAM)" tvg-logo="https://i.postimg.cc/wMvKprVd/cine-premium.jpg" group-title="CINE PREMIUM",Cine | Premium (LATAM)
+http://181.78.23.26:45000/play/a03x
+#EXTINF:-1 tvg-name="Cine Western | Samsung TV Plus (ES)" tvg-logo="https://i.postimg.cc/Rhw2b3jN/cinew.jpg" group-title="Rakuten TV",Cine Western | Samsung TV Plus (ES)
+https://jmp2.uk/stvp-ES2300005G7
+#EXTINF:-1 tvg-name="Ent | 40 Media Group (AR)" tvg-logo="https://i.postimg.cc/BvY4SmPr/ent-ch.jpg" group-title="CINE PREMIUM",Ent | 40 Media Group (AR)
+https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-name="Ent | Family (AR)" tvg-logo="https://i.postimg.cc/7h4BpkYw/ent-f.jpg" group-title="CINE PREMIUM",Ent | Family (AR)
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-name="Ent | Clasics (AR)" tvg-logo="https://i.postimg.cc/Zq74bwvX/ent-c.jpg" group-title="CINE PREMIUM",Ent | Clasics (AR)
+https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-name="Ent | Comedy (AR)" tvg-logo="https://i.postimg.cc/QtFsHccS/ent-co.jpg" group-title="CINE PREMIUM",Ent | Comedy (AR)
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-name="Ent | Drama (AR)" tvg-logo="https://i.postimg.cc/k429BWWf/ent-d.jpg" group-title="CINE PREMIUM",Ent | Drama (AR)
+https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-name="Ent | Extreme (AR)" tvg-logo="https://i.postimg.cc/DZSF811x/ent-e.jpg" group-title="CINE PREMIUM",Ent | Extreme (AR)
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-name="Ent | Life (AR)" tvg-logo="https://i.postimg.cc/brP6KhN8/ent-l.jpg" group-title="CINE PREMIUM",Ent | Life (AR)
+https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-name="Ent | Movies (AR)" tvg-logo="https://i.postimg.cc/x8PsQ4q7/ent-m.jpg" group-title="CINE PREMIUM",Ent | Movies (AR)
+https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-name="Entertainment Play | Classic (PE)" tvg-logo="https://i.postimg.cc/L5thCXtM/enter-c.jpg" group-title="CINE PREMIUM",Entertainment Play | Classic (PE)
+https://video02.logicahost.com.br/classic/classic/playlist.m3u8
+#EXTINF:-1 tvg-name="FMTV | Super Classic (EC)" tvg-logo="https://i.postimg.cc/3N8VW8HT/fm2.jpg" group-title="CINE PREMIUM",FMTV | Super Classic (EC)
+https://s2.tvdatta.com:3307/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="Grjngo | Películas del Oeste | Plex (ES)" tvg-logo="https://i.postimg.cc/bYH0SRVM/grj.jpg" group-title="Rakuten TV",Grjngo | Películas del Oeste | Plex (ES)
+https://amogonetworx-grjngo-2-eu.plex.wurl.tv/2000.m3u8
+#EXTINF:-1 tvg-name="Grjngo | Películas del Oeste | Samsung TV Plus | Opción 2 (ES)" tvg-logo="https://i.postimg.cc/hjLmBLrX/grjes.jpg" group-title="Rakuten TV",Grjngo | Películas del Oeste | Samsung TV Plus | Opción 2 (ES)
+https://jmp2.uk/stvp-ESBC2700002LO
+#EXTINF:-1 tvg-name="MAXTV | Movies (LATAM)" tvg-logo="https://i.postimg.cc/Zn6WTf6F/maxtvmovies.jpg" group-title="CINE PREMIUM",MAXTV | Movies (LATAM)
+https://tvstreaming.albpo.com/memfs/8d987761-7923-4532-a95d-20723ae95374.m3u8
+#EXTINF:-1 tvg-name="Mega Cine TV (RD)" tvg-logo="https://i.postimg.cc/2Sv4h0Xd/megacine.jpg" group-title="CINE PREMIUM",Mega Cine TV (RD)
+https://cnn.hostlagarto.com/megacinetv/index.m3u8
+#EXTINF:-1 tvg-name="Orbit (RD)" tvg-logo="https://i.postimg.cc/bJ1LyZYW/orbit.jpg" group-title="CINE PREMIUM",Orbit (RD)
+https://cnn.hostlagarto.com/orbittv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Wester (PE)" tvg-logo="https://i.postimg.cc/K82Pn9v0/west2.jpg" group-title="Rakuten TV",Wester (PE)
+https://cablered.iptvperu.tv:1936/cablered/west/playlist.m3u8
+#EXTINF:-1 tvg-name="HBO (LATAM)" tvg-logo="https://i.postimg.cc/yxnqzfnP/hbo.jpg" group-title="CINE PREMIUM",HBO (LATAM)
+http://corgol.com@45.228.234.30:16000/play/a008
+#EXTINF:-1 tvg-name="HBO | Opción 3 (LATAM)" tvg-logo="https://i.postimg.cc/yxnqzfnP/hbo.jpg" group-title="CINE PREMIUM",HBO | Opción 3 (LATAM)
+http://45.171.64.30:6060/play/a00h/index.m3u8
+#EXTINF:-1 tvg-name="HBO | 2 (LATAM)" tvg-logo="https://i.postimg.cc/J0PDnYRj/hbo2-v.jpg" group-title="CINE PREMIUM",HBO | 2 (LATAM)
+http://corgol.com@45.228.234.30:16000/play/a009
+#EXTINF:-1 tvg-name="HBO | 2 | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/J0PDnYRj/hbo2-v.jpg" group-title="CINE PREMIUM",HBO | 2 | Opción 2 (LATAM)
+http://168.228.44.241:9997/play/a00c/index.m3u8
+#EXTINF:-1 tvg-name="HBO | 2 | Opción 3 (LATAM)" tvg-logo="https://i.postimg.cc/J0PDnYRj/hbo2-v.jpg" group-title="CINE PREMIUM",HBO | 2 | Opción 3 (LATAM)
+http://45.171.64.30:6060/play/a00i/index.m3u8
+#EXTINF:-1 tvg-name="HBO | Plus (LATAM)" tvg-logo="https://i.postimg.cc/L5jJtpw1/hbo-plusx.jpg" group-title="CINE PREMIUM",HBO | Plus (LATAM)
+http://45.228.234.30:16000/play/a00a/index.m3u8
+#EXTINF:-1 tvg-name="HBO | Plus | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/L5jJtpw1/hbo-plusx.jpg" group-title="CINE PREMIUM",HBO | Plus | Opción 2 (LATAM)
+http://corgol.com@45.228.234.30:16000/play/a00a
+#EXTINF:-1 tvg-name="HBO | Plus | Opción 3 (LATAM)" tvg-logo="https://i.postimg.cc/L5jJtpw1/hbo-plusx.jpg" group-title="CINE PREMIUM",HBO | Plus | Opción 3 (LATAM)
+http://200.115.120.1:8000/play/ca137/index.m3u8
+#EXTINF:-1 tvg-name="HBO | Plus | Opción 4 (LATAM)" tvg-logo="https://i.postimg.cc/L5jJtpw1/hbo-plusx.jpg" group-title="CINE PREMIUM",HBO | Plus | Opción 4 (LATAM)
+http://168.228.44.241:9997/play/a00d/index.m3u8
+#EXTINF:-1 tvg-name="HBO | Plus | Opción 5 (LATAM)" tvg-logo="https://i.postimg.cc/L5jJtpw1/hbo-plusx.jpg" group-title="CINE PREMIUM",HBO | Plus | Opción 5 (LATAM)
+http://45.171.64.30:6060/play/a00j/index.m3u8
+#EXTINF:-1 tvg-name="HBO | Family (LATAM)" tvg-logo="https://i.postimg.cc/RZLSZRFj/hbo-family.jpg" group-title="CINE PREMIUM",HBO | Family (LATAM)
+http://181.205.130.194:4000/play/a0dr
+#EXTINF:-1 tvg-name="HBO | Family | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/RZLSZRFj/hbo-family.jpg" group-title="CINE PREMIUM",HBO | Family | Opción 2 (LATAM)
+http://45.228.234.30:16000/play/a00b/index.m3u8
+#EXTINF:-1 tvg-name="HBO | Family | Opción 3 (LATAM)" tvg-logo="https://i.postimg.cc/RZLSZRFj/hbo-family.jpg" group-title="CINE PREMIUM",HBO | Family | Opción 3 (LATAM)
+http://200.115.120.1:8000/play/ca135/index.m3u8
+#EXTINF:-1 tvg-name="HBO | Family | Opción 4 (LATAM)" tvg-logo="https://i.postimg.cc/RZLSZRFj/hbo-family.jpg" group-title="CINE PREMIUM",HBO | Family | Opción 4 (LATAM)
+http://168.228.44.241:9997/play/a00e/index.m3u8
+#EXTINF:-1 tvg-name="HBO | Family | Opción 5 (LATAM)" tvg-logo="https://i.postimg.cc/RZLSZRFj/hbo-family.jpg" group-title="CINE PREMIUM",HBO | Family | Opción 5 (LATAM)
+http://45.171.64.30:6060/play/a00k/index.m3u8
+#EXTINF:-1 tvg-name="HBO | Xtreme (LATAM)" tvg-logo="https://i.postimg.cc/prRkRR6N/hbo-xtreme.jpg" group-title="CINE PREMIUM",HBO | Xtreme (LATAM)
+http://190.60.37.118:4000/play/a03z
+#EXTINF:-1 tvg-name="HBO | Xtreme | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/prRkRR6N/hbo-xtreme.jpg" group-title="CINE PREMIUM",HBO | Xtreme | Opción 2 (LATAM)
+http://45.228.234.30:16000/play/a00c/index.m3u8
+#EXTINF:-1 tvg-name="HBO | Xtreme | Opción 3 (LATAM)" tvg-logo="https://i.postimg.cc/prRkRR6N/hbo-xtreme.jpg" group-title="CINE PREMIUM",HBO | Xtreme | Opción 3 (LATAM)
+http://corgol.com@45.228.234.30:16000/play/a00c
+#EXTINF:-1 tvg-name="HBO | Xtreme | Opción 4 (LATAM)" tvg-logo="https://i.postimg.cc/prRkRR6N/hbo-xtreme.jpg" group-title="CINE PREMIUM",HBO | Xtreme | Opción 4 (LATAM)
+http://168.228.44.241:9997/play/a00f/index.m3u8
+#EXTINF:-1 tvg-name="HBO | Xtreme | Opción 5 (LATAM)" tvg-logo="https://i.postimg.cc/prRkRR6N/hbo-xtreme.jpg" group-title="CINE PREMIUM",HBO | Xtreme | Opción 5 (LATAM)
+http://45.171.64.30:6060/play/a00l/index.m3u8
+#EXTINF:-1 tvg-name="HBO | Mundi (LATAM)" tvg-logo="https://i.postimg.cc/28vQQTb8/hbo-mundi.jpg" group-title="CINE PREMIUM",HBO | Mundi (LATAM)
+http://200.115.120.1:8000/play/ca136/index.m3u8
+#EXTINF:-1 tvg-name="HBO | Signature (LATAM)" tvg-logo="https://i.postimg.cc/yNh92TC8/hbo-signature.jpg" group-title="CINE PREMIUM",HBO | Signature (LATAM)
+http://200.115.120.1:8000/play/ca139/index.m3u8
+#EXTINF:-1 tvg-name="Cinecanal (LATAM)" tvg-logo="https://i.postimg.cc/bJLx4KZz/cinecanal.jpg" group-title="CINE PREMIUM",Cinecanal (LATAM)
+http://181.78.23.26:45000/play/a006
+#EXTINF:-1 tvg-name="Cinecanal | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/bJLx4KZz/cinecanal.jpg" group-title="CINE PREMIUM",Cinecanal | Opción 2 (LATAM)
+http://181.205.130.194:4000/play/a06e
+#EXTINF:-1 tvg-name="Cinecanal | Opción 3 (LATAM)" tvg-logo="https://i.postimg.cc/bJLx4KZz/cinecanal.jpg" group-title="CINE PREMIUM",Cinecanal | Opción 3 (LATAM)
+http://138.121.15.230:9002/CINECANAL/index.m3u8
+#EXTINF:-1 tvg-name="Cinecanal | Opción 4 (LATAM)" tvg-logo="https://i.postimg.cc/bJLx4KZz/cinecanal.jpg" group-title="CINE PREMIUM",Cinecanal | Opción 4 (LATAM)
+http://168.228.44.241:9997/play/a03d/index.m3u8
+#EXTINF:-1 tvg-name="Cinecanal | Opción 5 (LATAM)" tvg-logo="https://i.postimg.cc/bJLx4KZz/cinecanal.jpg" group-title="CINE PREMIUM",Cinecanal | Opción 5 (LATAM)
+https://cablered.iptvperu.tv:1936/cablered/cinecanal_new/playlist.m3u8
+#EXTINF:-1 tvg-name="Cinemax (LATAM)" tvg-logo="https://i.postimg.cc/tJWZYnMX/cinemax-la.jpg" group-title="CINE PREMIUM",Cinemax (LATAM)
+http://181.78.23.26:45000/play/a02y
+#EXTINF:-1 tvg-name="Cinemax | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/tJWZYnMX/cinemax-la.jpg" group-title="CINE PREMIUM",Cinemax | Opción 2 (LATAM)
+http://168.228.44.241:9997/play/a02r/index.m3u8
+#EXTINF:-1 tvg-name="Cinemax | Diferido (LATAM)" tvg-logo="https://i.postimg.cc/W45TsBrk/cinem.jpg" group-title="CINE PREMIUM",Cinemax | Diferido (LATAM)
+http://200.115.120.1:8000/play/ca122/index.m3u8
+#EXTINF:-1 tvg-name="Cinemax | Diferido | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/W45TsBrk/cinem.jpg" group-title="CINE PREMIUM",Cinemax | Diferido | Opción 2 (LATAM)
+http://corgol.com@45.228.234.30:16000/play/a027
+#EXTINF:-1 tvg-name="Cinemax | Diferido 2 (LATAM)" tvg-logo="https://i.postimg.cc/W45TsBrk/cinem.jpg" group-title="CINE PREMIUM",Cinemax | Diferido 2 (LATAM)
+http://45.171.64.30:6060/play/a04a/index.m3u8
+#EXTINF:-1 tvg-name="Space (LATAM)" tvg-logo="https://i.postimg.cc/jj18vRqY/space.jpg" group-title="CINE PREMIUM",Space (LATAM)
+http://45.228.234.30:16000/play/a02e/index.m3u8
+#EXTINF:-1 tvg-name="Space | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/jj18vRqY/space.jpg" group-title="CINE PREMIUM",Space | Opción 2 (LATAM)
+http://168.228.44.241:9997/play/a02x/index.m3u8
+#EXTINF:-1 tvg-name="Space | Opción 3 (LATAM)" tvg-logo="https://i.postimg.cc/jj18vRqY/space.jpg" group-title="CINE PREMIUM",Space | Opción 3 (LATAM)
+https://cablered.iptvperu.tv:1936/cablered/space_new/playlist.m3u8
+#EXTINF:-1 tvg-name="Space | Diferido (LATAM)" tvg-logo="https://i.postimg.cc/K89wPQLT/space2.jpg" group-title="CINE PREMIUM",Space | Diferido (LATAM)
+http://181.78.23.26:45000/play/a031
+#EXTINF:-1 tvg-name="Space | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/K89wPQLT/space2.jpg" group-title="CINE PREMIUM",Space | Opción 2 (LATAM)
+http://200.10.30.241:8000/play/a01m/index.m3u8
+#EXTINF:-1 tvg-name="Multipremier | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/523mnXy2/multipremier.jpg" group-title="CINE PREMIUM",Multipremier | Opción 2 (LATAM)
+http://200.115.120.1:8000/play/ca026/index.m3u8
+#EXTINF:-1 tvg-name="Multipremier | Opción 3 (LATAM)" tvg-logo="https://i.postimg.cc/523mnXy2/multipremier.jpg" group-title="CINE PREMIUM",Multipremier | Opción 3 (LATAM)
+http://168.228.44.241:9997/play/a02p/index.m3u8
+#EXTINF:-1 tvg-name="MC | Multicinema (LATAM)" tvg-logo="https://i.postimg.cc/kgzHwNjC/MC.jpg" group-title="CINE PREMIUM",MC | Multicinema (LATAM)
+http://168.228.44.241:9997/play/a08t/index.m3u8
+#EXTINF:-1 tvg-name="MC | Multicinema | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/kgzHwNjC/MC.jpg" group-title="CINE PREMIUM",MC | Multicinema | Opción 2 (LATAM)
+http://45.171.64.30:6060/play/a05q/index.m3u8
+#EXTINF:-1 tvg-name="Studio Universal (LATAM)" tvg-logo="https://i.postimg.cc/VNFmMcGB/studiouniversal.jpg" group-title="CINE PREMIUM",Studio Universal (LATAM)
+http://corgol.com@45.228.234.30:16000/play/a028
+#EXTINF:-1 tvg-name="Studio Universal | Opción 3 (LATAM)" tvg-logo="https://i.postimg.cc/VNFmMcGB/studiouniversal.jpg" group-title="CINE PREMIUM",Studio Universal | Opción 3 (LATAM)
+http://168.228.44.241:9997/play/a064/index.m3u8
+#EXTINF:-1 tvg-name="Studio Universal | Opción 4 (LATAM)" tvg-logo="https://i.postimg.cc/VNFmMcGB/studiouniversal.jpg" group-title="CINE PREMIUM",Studio Universal | Opción 4 (LATAM)
+http://45.171.64.30:6060/play/a02b/index.m3u8
+#EXTINF:-1 tvg-name="Universal | Cinema | Este (LATAM)" tvg-logo="https://i.postimg.cc/SxrgD3gk/universal-cinema.jpg" group-title="CINE PREMIUM",Universal | Cinema | Este (LATAM)
+http://45.228.234.30:16000/play/a06c/index.m3u8
+#EXTINF:-1 tvg-name="Universal | Cinema | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/SxrgD3gk/universal-cinema.jpg" group-title="CINE PREMIUM",Universal | Cinema | Opción 2 (LATAM)
+http://168.228.44.241:9997/play/a01p/index.m3u8
+#EXTINF:-1 tvg-name="Universal | Cinema | Oeste (LATAM)" tvg-logo="https://i.postimg.cc/J03PC4kF/univer-oc.jpg" group-title="CINE PREMIUM",Universal | Cinema | Oeste (LATAM)
+http://200.115.120.1:8000/play/ca145/index.m3u8
+#EXTINF:-1 tvg-name="Sony Channel (LATAM)" tvg-logo="https://i.postimg.cc/sx5jh4gN/sony-la2.jpg" group-title="CINE PREMIUM",Sony Channel (LATAM)
+http://181.78.23.26:45000/play/a02z
+#EXTINF:-1 tvg-name="Sony Channel | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/sx5jh4gN/sony-la2.jpg" group-title="CINE PREMIUM",Sony Channel | Opción 2 (LATAM)
+http://200.10.30.241:8000/play/a02y/index.m3u8
+#EXTINF:-1 tvg-name="Sony Channel | Opción 3 (LATAM)" tvg-logo="https://i.postimg.cc/sx5jh4gN/sony-la2.jpg" group-title="CINE PREMIUM",Sony Channel | Opción 3 (LATAM)
+http://45.228.234.30:16000/play/a01b/index.m3u8
+#EXTINF:-1 tvg-name="Sony Channel | Opción 4 (LATAM)" tvg-logo="https://i.postimg.cc/sx5jh4gN/sony-la2.jpg" group-title="CINE PREMIUM",Sony Channel | Opción 4 (LATAM)
+http://138.121.15.230:9002/SONY/index.m3u8
+#EXTINF:-1 tvg-name="Sony Channel | Opción 5 (LATAM)" tvg-logo="https://i.postimg.cc/sx5jh4gN/sony-la2.jpg" group-title="CINE PREMIUM",Sony Channel | Opción 5 (LATAM)
+http://168.228.44.241:9997/play/a03c/index.m3u8
+#EXTINF:-1 tvg-name="Sony | Cine (LATAM)" tvg-logo="https://i.postimg.cc/R0wK0cFk/sony-cine.jpg" group-title="CINE PREMIUM",Sony | Cine (LATAM)
+https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
+#EXTINF:-1 tvg-name="Sony | Movies (LATAM)" tvg-logo="https://i.postimg.cc/QNT1f85g/sony-movies.jpg" group-title="CINE PREMIUM",Sony | Movies (LATAM)
+http://45.228.234.30:16000/play/a05f/index.m3u8
+#EXTINF:-1 tvg-name="Sony | Movies | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/QNT1f85g/sony-movies.jpg" group-title="CINE PREMIUM",Sony | Movies | Opción 2 (LATAM)
+http://168.228.44.241:9997/play/a01a/index.m3u8
+#EXTINF:-1 tvg-name="Sony | One | Cinema (LATAM)" tvg-logo="https://i.postimg.cc/KjqB9ZXg/sony-cinem.jpg" group-title="CINE PREMIUM",Sony | One | Cinema (LATAM)
+https://55a8e146e2a14a0288735149357b44c0.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-mx_SonyOneCinema/playlist.m3u8
+#EXTINF:-1 tvg-name="Golden (LATAM)" tvg-logo="https://i.postimg.cc/Rh5nNDJD/golden.jpg" group-title="CINE PREMIUM",Golden (LATAM)
+http://181.78.23.26:45000/play/a04c
+#EXTINF:-1 tvg-name="Golden | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/Rh5nNDJD/golden.jpg" group-title="CINE PREMIUM",Golden | Opción 2 (LATAM)
+http://45.228.234.30:16000/play/a06k/index.m3u8
+#EXTINF:-1 tvg-name="Golden | Opción 3 (LATAM)" tvg-logo="https://i.postimg.cc/Rh5nNDJD/golden.jpg" group-title="CINE PREMIUM",Golden | Opción 3 (LATAM)
+http://181.78.12.119:16123/play/ch46/index.m3u8
+#EXTINF:-1 tvg-name="Golden | Opción 4 (LATAM)" tvg-logo="https://i.postimg.cc/Rh5nNDJD/golden.jpg" group-title="CINE PREMIUM",Golden | Opción 4 (LATAM)
+http://45.171.64.30:6060/play/a013/index.m3u8
+#EXTINF:-1 tvg-name="Golden | Edge | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/Y2Z2jkJY/golden-edge.jpg" group-title="CINE PREMIUM",Golden | Edge | Opción 2 (LATAM)
+http://181.78.12.119:16123/play/ch47/index.m3u8
+#EXTINF:-1 tvg-name="Golden | Premier 1 (LATAM)" tvg-logo="https://i.postimg.cc/fbQL79RV/golden-premier.jpg" group-title="CINE PREMIUM",Golden | Premier 1 (LATAM)
+http://168.228.44.241:9997/play/a06m/index.m3u8
+#EXTINF:-1 tvg-name="Golden | Premier 2 (LATAM)" tvg-logo="https://i.postimg.cc/0QFWBPMH/golden-premier2.jpg" group-title="CINE PREMIUM",Golden | Premier 2 (LATAM)
+http://168.228.44.241:9997/play/a06n/index.m3u8
+#EXTINF:-1 tvg-name="Star Channel (LATAM)" tvg-logo="https://i.postimg.cc/DyTkkpGP/star2.jpg" group-title="CINE PREMIUM",Star Channel (LATAM)
+http://181.78.23.26:45000/play/a008
+#EXTINF:-1 tvg-name="Star Channel | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/DyTkkpGP/star2.jpg" group-title="CINE PREMIUM",Star Channel | Opción 2 (LATAM)
+http://181.205.130.194:4000/play/a06k
+#EXTINF:-1 tvg-name="Star Channel | Opción 3 (LATAM)" tvg-logo="https://i.postimg.cc/DyTkkpGP/star2.jpg" group-title="CINE PREMIUM",Star Channel | Opción 3 (LATAM)
+http://45.228.234.30:16000/play/a01n/index.m3u8
+#EXTINF:-1 tvg-name="Star Channel | Opción 4 (LATAM)" tvg-logo="https://i.postimg.cc/DyTkkpGP/star2.jpg" group-title="CINE PREMIUM",Star Channel | Opción 4 (LATAM)
+http://190.61.47.54:8000/play/a035/index.m3u8
+#EXTINF:-1 tvg-name="Star Channel | Opción 5 (LATAM)" tvg-logo="https://i.postimg.cc/DyTkkpGP/star2.jpg" group-title="CINE PREMIUM",Star Channel | Opción 5 (LATAM)
+http://168.228.44.241:9997/play/a03a/index.m3u8
+#EXTINF:-1 tvg-name="Star Channel | Diferido (LATAM)" tvg-logo="https://i.postimg.cc/k57DLsLs/starchannel.jpg" group-title="CINE PREMIUM",Star Channel | Diferido (LATAM)
+https://cablered.iptvperu.tv:1936/cablered/starchannel_new/playlist.m3u8
+#EXTINF:-1 tvg-name="Warner (LATAM)" tvg-logo="https://i.postimg.cc/m2HgpJpC/warner.jpg" group-title="CINE PREMIUM",Warner (LATAM)
+http://181.205.130.194:4000/play/a07f
+#EXTINF:-1 tvg-name="Warner | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/m2HgpJpC/warner.jpg" group-title="CINE PREMIUM",Warner | Opción 2 (LATAM)
+http://200.115.120.1:8000/play/ca072/index.m3u8
+#EXTINF:-1 tvg-name="Warner | Opción 3 (LATAM)" tvg-logo="https://i.postimg.cc/yd06wJx9/war2.jpg" group-title="CINE PREMIUM",Warner | Opción 3 (LATAM)
+http://45.228.234.30:16000/play/a01o/index.m3u8
+#EXTINF:-1 tvg-name="Warner | Opción 4 (LATAM)" tvg-logo="https://i.postimg.cc/ZRHQf7Sj/wbd.jpg" group-title="CINE PREMIUM",Warner | Opción 4 (LATAM)
+http://168.228.44.241:9997/play/a03b/index.m3u8
+#EXTINF:-1 tvg-name="Warner | Opción 5 (LATAM)" tvg-logo="https://i.postimg.cc/ZRHQf7Sj/wbd.jpg" group-title="CINE PREMIUM",Warner | Opción 5 (LATAM)
+http://45.171.64.30:6060/play/a03b/index.m3u8
+#EXTINF:-1 tvg-name="AMC (LATAM)" tvg-logo="https://i.postimg.cc/BnzGyLfz/amc-b.jpg" group-title="CINE PREMIUM",AMC (LATAM)
+http://168.228.44.241:9997/play/a03y/index.m3u8
+#EXTINF:-1 tvg-name="AMC | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/tTDnRn7N/amc-us.jpg" group-title="CINE PREMIUM",AMC | Opción 2 (LATAM)
+http://181.78.12.119:16123/play/ch13/index.m3u8
+#EXTINF:-1 tvg-name="AMC | Opción 3 (LATAM)" tvg-logo="https://i.postimg.cc/tTDnRn7N/amc-us.jpg" group-title="CINE PREMIUM",AMC | Opción 3 (LATAM)
+http://45.171.64.30:6060/play/a051/index.m3u8
+#EXTINF:-1 tvg-name="FX (LATAM)" tvg-logo="https://i.postimg.cc/jjKbbp2S/fx2.jpg" group-title="CINE PREMIUM",FX (LATAM)
+http://181.78.23.26:45000/play/a032
+#EXTINF:-1 tvg-name="FX | Opción 2 (LATAM)" tvg-logo="https://i.postimg.cc/jjKbbp2S/fx2.jpg" group-title="CINE PREMIUM",FX | Opción 2 (LATAM)
+http://181.78.12.119:16123/play/ch08/index.m3u8
+#EXTINF:-1 tvg-name="FX | Opción 3 (LATAM)" tvg-logo="https://i.postimg.cc/jjKbbp2S/fx2.jpg" group-title="CINE PREMIUM",FX | Opción 3 (LATAM)
+http://168.228.44.241:9997/play/a032/index.m3u8
+#EXTINF:-1 tvg-name="FX | Opción 4 (LATAM)" tvg-logo="https://i.postimg.cc/jjKbbp2S/fx2.jpg" group-title="CINE PREMIUM",FX | Opción 4 (LATAM)
+https://cablered.iptvperu.tv:1936/cablered/fx_new/playlist.m3u8
+#EXTINF:-1 tvg-id="5f1ac2591dd8880007bb7d6d" tvg-name="Cine Acción" tvg-logo="https://images.pluto.tv/channels/5f1ac2591dd8880007bb7d6d/colorLogoPNG_1733440545178.png" group-title="Pluto TV | Latino",Cine Acción
+https://jmp2.uk/plu-5f1ac2591dd8880007bb7d6d.m3u8
+#EXTINF:-1 tvg-id="5f1ac1f1b66c76000790ef27" tvg-name="Cine Estelar" tvg-logo="https://images.pluto.tv/channels/5f1ac1f1b66c76000790ef27/colorLogoPNG.png" group-title="Pluto TV | Latino",Cine Estelar
+https://jmp2.uk/plu-5f1ac1f1b66c76000790ef27.m3u8
+#EXTINF:-1 tvg-id="6385e82900ab2e000768a058" tvg-name="Western" tvg-logo="https://images.pluto.tv/channels/6385e82900ab2e000768a058/colorLogoPNG.png" group-title="Rakuten TV",Western
+https://jmp2.uk/plu-6385e82900ab2e000768a058.m3u8
+#EXTINF:-1 tvg-id="5e972a21ad709d00074195ba" tvg-name="Estrellas de Acción" tvg-logo="https://images.pluto.tv/channels/5e972a21ad709d00074195ba/colorLogoPNG.png" group-title="Pluto TV | Latino",Estrellas de Acción
+https://jmp2.uk/plu-5e972a21ad709d00074195ba.m3u8
+#EXTINF:-1 tvg-id="5dcb62e63d4d8f0009f36881" tvg-name="Cine Acción" tvg-logo="https://images.pluto.tv/channels/5dcb62e63d4d8f0009f36881/colorLogoPNG_1760378798093.png" group-title="Pluto TV | Latino",Cine Acción
+https://jmp2.uk/plu-5dcb62e63d4d8f0009f36881.m3u8
+#EXTINF:-1 tvg-id="5dcde437229eff00091b6c30" tvg-name="Cine Estelar" tvg-logo="https://images.pluto.tv/channels/5dcde437229eff00091b6c30/colorLogoPNG_1769014514491.png" group-title="Pluto TV | Latino",Cine Estelar
+https://jmp2.uk/plu-5dcde437229eff00091b6c30.m3u8
+#EXTINF:-1 tvg-id="5dcde1317578340009b751d0" tvg-name="Series" tvg-logo="https://images.pluto.tv/channels/5dcde1317578340009b751d0/colorLogoPNG.png" group-title="Pluto TV | Latino",Series
+https://jmp2.uk/plu-5dcde1317578340009b751d0.m3u8
+#EXTINF:-1 tvg-id="64ff270f30ab3300084e259c" tvg-name="Rookie Blue: Policías Novatos" tvg-logo="https://images.pluto.tv/channels/64ff270f30ab3300084e259c/colorLogoPNG.png" group-title="Pluto TV | Latino",Rookie Blue: Policías Novatos
+https://jmp2.uk/plu-64ff270f30ab3300084e259c.m3u8
+#EXTINF:-1 tvg-name="Canal 3 | Pinamar (AR)" tvg-logo="https://i.postimg.cc/6qRC3mq5/3.jpg" group-title="CINE PREMIUM",Canal 3 | Pinamar (AR)
+https://intelincloud01.com.ar/hls/cn3/index.m3u8
+#EXTINF:-1 tvg-name="Canal 12 | Metro TV (AR)" tvg-logo="https://i.postimg.cc/VLDrP2jz/canal12.jpg" group-title="CINE PREMIUM",Canal 12 | Metro TV (AR)
+https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
+#EXTINF:-1 tvg-name="Cosmos TV (AR)" tvg-logo="https://i.postimg.cc/C5vXpD1B/cosmotv.jpg" group-title="CINE PREMIUM",Cosmos TV (AR)
+https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
+#EXTINF:-1 tvg-name="NEO TV (AR)" tvg-logo="https://i.postimg.cc/MHyZqPhS/neotv.jpg" group-title="CINE PREMIUM",NEO TV (AR)
+https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
+#EXTINF:-1 tvg-name="Canal 2 | Quellon (CL)" tvg-logo="https://i.postimg.cc/FRSQQYK0/2quellon.jpg" group-title="CINE PREMIUM",Canal 2 | Quellon (CL)
+https://unlimited1-cl-isp.dps.live/tvquellon/tvquellon.smil/tvquellon/livestream1/chunks.m3u8
+#EXTINF:-1 tvg-name="Enfoque Digital TV (CL)" tvg-logo="https://iili.io/HzzJkvV.jpg" group-title="CINE PREMIUM",Enfoque Digital TV (CL)
+https://5eaccbab48461.streamlock.net:1936/8074/8074/chunklist_w828842357.m3u8
+#EXTINF:-1 tvg-name="La Melinkana (CL)" tvg-logo="https://i.postimg.cc/yNMkscx0/lame.jpg" group-title="CINE PREMIUM",La Melinkana (CL)
+https://v1.tustreaming.cl/melinkana/index.m3u8
+#EXTINF:-1 tvg-name="360 RFTV (CR)" tvg-logo="https://i.postimg.cc/BvY1V7Wt/360r.jpg" group-title="Cine / Películas",360 RFTV (CR)
+https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
+#EXTINF:-1 tvg-name="Costa Rica Channel (CR)" tvg-logo="https://i.postimg.cc/Y0N0L4R0/costaricachannel.jpg" group-title="Cine / Películas",Costa Rica Channel (CR)
+https://video0.rogohosting.com:19360/8006/8006.m3u8
+#EXTINF:-1 tvg-name="Garabito TV | Puntarenas (CR)" tvg-logo="https://i.postimg.cc/159Vq3Sr/garabitotv.jpg" group-title="Cine / Películas",Garabito TV | Puntarenas (CR)
+https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8
+#EXTINF:-1 tvg-name="Guatuso TV | Cinema (CR)" tvg-logo="https://i.postimg.cc/g0RwzdSS/guatusoc.jpg" group-title="Cine / Películas",Guatuso TV | Cinema (CR)
+https://5cf4a2c2512a2.streamlock.net/8172/8172/playlist.m3u8
+#EXTINF:-1 tvg-name="Limón TV (CR)" tvg-logo="https://i.postimg.cc/3NxBT05N/limontv.jpg" group-title="Cine / Películas",Limón TV (CR)
+http://k4.usastreams.com/limontv1/limontv1/chunklist_w1958710633.m3u8
+#EXTINF:-1 tvg-name="LSTV | Los Santos TV (CR)" tvg-logo="https://i.postimg.cc/qMtDFb1B/lstv.jpg" group-title="Cine / Películas",LSTV | Los Santos TV (CR)
+https://lstv.duckdns.org:449/hls/lstv.m3u8
+#EXTINF:-1 tvg-name="Norte Informativo (CR)" tvg-logo="https://i.postimg.cc/gjV2Z4t7/norteinformativo1.jpg" group-title="Cine / Películas",Norte Informativo (CR)
+https://videohd.live:19360/8076/8076.m3u8
+#EXTINF:-1 tvg-name="Nicoya TV (CR)" tvg-logo="https://i.postimg.cc/0yx5929L/nicoyatv.jpg" group-title="Cine / Películas",Nicoya TV (CR)
+https://59ef525c24caa.streamlock.net/nicoyatv/nicoyatv/playlist.m3u8
+#EXTINF:-1 tvg-name="STV | San Vito (CR)" tvg-logo="https://i.postimg.cc/d3yWFNtL/sanvito1.jpg" group-title="Cine / Películas",STV | San Vito (CR)
+https://lstv.duckdns.org:449/hls/stv.m3u8
+#EXTINF:-1 tvg-name="Tele + (CR)" tvg-logo="https://i.postimg.cc/FR8vnPC9/telemas3.jpg" group-title="Cine / Películas",Tele + (CR)
+https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="TeleSur (CR)" tvg-logo="https://i.postimg.cc/sgw3TCmQ/telesurx.jpg" group-title="Cine / Películas",TeleSur (CR)
+https://s1.tvdatta.com:3582/live/telesurlive.m3u8
+#EXTINF:-1 tvg-name="Latacunga TV (EC)" tvg-logo="https://i.postimg.cc/s28B7QnF/la.jpg" group-title="CINE PREMIUM",Latacunga TV (EC)
+https://stmv1.voxtvhd.com.br/latacungatv/latacungatv/playlist.m3u8
+#EXTINF:-1 tvg-name="ABC TeleShow (PE)" tvg-logo="https://i.postimg.cc/d0mPZzBs/abctele.jpg" group-title="Cine / Películas",ABC TeleShow (PE)
+https://live-evg10.tv360.bitel.com.pe/bitel/abctv/playlist.m3u8
+#EXTINF:-1 tvg-name="ABC TV (PE)" tvg-logo="https://i.postimg.cc/15wQZnqt/abctv.jpg" group-title="Cine / Películas",ABC TV (PE)
+https://live-evg8.tv360.bitel.com.pe/bitel/abctelevisionSRT/playlist.m3u8
+#EXTINF:-1 tvg-name="Eco TV (PE)" tvg-logo="https://i.postimg.cc/vT5KWxRz/ecotv.jpg" group-title="Cine / Películas",Eco TV (PE)
+https://stream.ecoperu.tv/ECOTV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Eco TV | Opción 2 (PE)" tvg-logo="https://i.postimg.cc/vT5KWxRz/ecotv.jpg" group-title="Cine / Películas",Eco TV | Opción 2 (PE)
+https://live-evg8.tv360.bitel.com.pe/bitel/ecotv2/playlist.m3u8
+#EXTINF:-1 tvg-name="Max TV (PE)" tvg-logo="https://i.postimg.cc/KvVnHqYT/maxtv.jpg" group-title="Cine / Películas",Max TV (PE)
+https://srt.grupolimalive.com:8081/maxtv/video.m3u8
+#EXTINF:-1 tvg-name="Norselva | RTV (PE)" tvg-logo="https://i.postimg.cc/4yNXCp3z/norselva.jpg" group-title="Cine / Películas",Norselva | RTV (PE)
+https://live.obslivestream.com/norselvatv/index.m3u8
+#EXTINF:-1 tvg-name="Rumba (PE)" tvg-logo="https://i.postimg.cc/3rFBYRGL/rumba2.jpg" group-title="Cine / Películas",Rumba (PE)
+https://live-evg7.tv360.bitel.com.pe/bitel/rumba/playlist.m3u8
+#EXTINF:-1 tvg-name="Ultra TV (PE)" tvg-logo="https://i.postimg.cc/Y9RDxQJJ/ult.jpg" group-title="Cine / Películas",Ultra TV (PE)
+https://micanal.ovh/livestreams/82.Y5V0JHNSYGDA.m3u8
+#EXTINF:-1 tvg-name="Wo Digital (PE)" tvg-logo="https://i.postimg.cc/DyHHmcd0/woa.jpg" group-title="Cine / Películas",Wo Digital (PE)
+https://live-evg10.tv360.bitel.com.pe/bitel/WODigitalSRT/chunks.m3u8
+#EXTINF:-1 tvg-name="Canal 36 | Cotubarama TV (RD)" tvg-logo="https://i.postimg.cc/LX8J6zBG/canal36c.jpg" group-title="CINE PREMIUM",Canal 36 | Cotubarama TV (RD)
+https://host.streamingnation.live/p/3588/hybrid/play.m3u8
+#EXTINF:-1 tvg-name="Nitida TV (RD)" tvg-logo="https://i.postimg.cc/MZyRJX8n/nitida.jpg" group-title="CINE PREMIUM",Nitida TV (RD)
+https://ed18ov.live.opencaster.com/bznudxxdtppv/index.m3u8
+#EXTINF:-1 tvg-name="Nitida TV | Opción 2 (RD)" tvg-logo="https://i.postimg.cc/MZyRJX8n/nitida.jpg" group-title="CINE PREMIUM",Nitida TV | Opción 2 (RD)
+https://vs20.live.opencaster.com/bznudxxdtppv/index.m3u8
+#EXTINF:-1 tvg-name="Ready (RD)" tvg-logo="https://i.postimg.cc/HxWLwNzL/ready.jpg" group-title="CINE PREMIUM",Ready (RD)
+https://streaming.telecablecentral.com.do/ReadyTV/ReadyHD/playlist.m3u8
+#EXTINF:-1 tvg-name="Grjngo Western" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/adf6b2f1-7802-449a-a5ea-627a68bfb0c7.jpeg" group-title="Rakuten TV",Grjngo Western
+https://86ebcafef90e449fbb9439c196e7d149.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-es_GrjngoPeliculasDelOeste-1/playlist.m3u8
+#EXTINF:-1 tvg-name="Cine Sony" tvg-logo="https://i.imgur.com/bZWoDTg.png" group-title="CINE PREMIUM",Cine Sony
+https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
+#EXTINF:-1 tvg-name="Sony One Cinema" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/00/Sony_One_2024.png/revision/latest?cb=20240808205124" group-title="CINE PREMIUM",Sony One Cinema
+https://55a8e146e2a14a0288735149357b44c0.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-mx_SonyOneCinema/playlist.m3u8
+#EXTINF:-1 tvg-name="Sony One Hits Comedia" tvg-logo="https://i.ibb.co/JWNj6mNP/sony-one-hits-comedia-es.png" group-title="CINE PREMIUM",Sony One Hits Comedia
+https://7bb2f486b8cd470296181dff19a115d0.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-830-ES-SONYONEHITSCOMEDIA-LG_ES/playlist.m3u8
+#EXTINF:-1 tvg-name="Mega Cine TV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/2893-294x165-FFFFFF.jpg" group-title="Cine / Películas",Mega Cine TV
+https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
+#EXTINF:-1 tvg-name="HBO Plus HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Cine / Películas",HBO Plus HD
+http://190.61.101.11:7050/play/a050/index.m3u8?hls
+#EXTINF:-1 tvg-name="HBO Family HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="Cine / Películas",HBO Family HD
+http://190.61.101.11:7050/play/a051/index.m3u8?hls
+#EXTINF:-1 tvg-name="HBO Xtreme HD" tvg-logo="https://www.vertvcable.com/wp-content/uploads/2022/02/hboextreme.jpg" group-title="Cine / Películas",HBO Xtreme HD
+http://190.61.101.11:7050/play/a052/index.m3u8?hls
+#EXTINF:-1 tvg-name="Warner Channel HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="Cine / Películas",Warner Channel HD
+http://190.61.101.11:7050/play/a078/index.m3u8?hls
+#EXTINF:-1 tvg-name="Retro TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f6/RetroTV_logo.png" group-title="Cine / Películas",Retro TV
+https://stream.enlineatv.net/hls/retrotv/1_2/index.m3u8
+#EXTINF:-1 tvg-id="ESBC2700002LO" tvg-name="Grjngo - Películas Del Oeste" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700002LO_20260310T031628SQUARE.png" group-title="Rakuten TV",Grjngo - Películas Del Oeste
+https://jmp2.uk/stvp-ESBC2700002LO
+#EXTINF:-1 tvg-id="ES2300005G7" tvg-name="Cine Western" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2300005G7_20260127T040149SQUARE.png" group-title="Rakuten TV",Cine Western
+https://jmp2.uk/stvp-ES2300005G7
+#EXTINF:-1 tvg-name="AMC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="CINE PREMIUM",AMC
+http://190.61.101.11:7050/play/a07z/index.m3u8?hls
+#EXTINF:-1 tvg-name="Totalmusic 80s (Internacional)" tvg-logo="https://static.elektamedia.com/ch/tmc_80s.png" group-title="Música",Totalmusic 80s (Internacional)
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-name="VClassic TV (Chile)" tvg-logo="https://i.imgur.com/WIACJSy.png" group-title="Música",VClassic TV (Chile)
+https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8
+#EXTINF:-1 tvg-name="GOLDENPREMIER2.HD1" group-title="CINE PREMIUM",GOLDENPREMIER2.HD1
+http://190.14.10.19:16000/play/a08q/index.m3u8
+#EXTINF:-1 tvg-name="GOLDENPREMIER2.HD2" group-title="CINE PREMIUM",GOLDENPREMIER2.HD2
+http://179.51.136.19:8000/play/a0zg/index.m3u8
+#EXTINF:-1 tvg-name="AMC HD5" group-title="CINE PREMIUM",AMC HD5
+http://38.199.5.160:8000/play/a09n/index.m3u8
+#EXTINF:-1 tvg-name="WARNER CHANNEL HD7" group-title="CINE PREMIUM",WARNER CHANNEL HD7
+http://190.83.9.222:8000/play/ca044/index.m3u8
+#EXTINF:-1 tvg-name="WARNER CHANNEL HD8" group-title="CINE PREMIUM",WARNER CHANNEL HD8
+http://181.224.255.210:8001/play/a0od/index.m3u8
+#EXTINF:-1 tvg-name="HBO.HD2" group-title="CINE PREMIUM",HBO.HD2
+http://181.224.255.210:8001/play/a0f161/index.m3u8
+#EXTINF:-1 tvg-name="HBO.HD5" group-title="CINE PREMIUM",HBO.HD5
+http://38.199.5.160:8000/play/a09o/index.m3u8
+#EXTINF:-1 tvg-name="HBO.HD6" group-title="CINE PREMIUM",HBO.HD6
+http://191.97.59.33:8000/play/a07k/index.m3u8
+#EXTINF:-1 tvg-name="HBO.Family.HD8" group-title="CINE PREMIUM",HBO.Family.HD8
+http://181.224.255.210:8001/play/a0on/index.m3u8
+#EXTINF:-1 tvg-name="HBO.POP.HD7" group-title="CINE PREMIUM",HBO.POP.HD7
+http://190.60.37.115:8001/play/a0ww/index.m3u8
+#EXTINF:-1 tvg-name="HBO XTREME.HD7" group-title="CINE PREMIUM",HBO XTREME.HD7
+http://181.224.255.210:8001/play/a0nw/index.m3u8
+#EXTINF:-1 tvg-name="HBO XTREME.HD9" group-title="CINE PREMIUM",HBO XTREME.HD9
+http://190.60.37.115:8001/play/a0am/index.m3u8
+#EXTINF:-1 tvg-name="HBO.PLUS.HD1" group-title="CINE PREMIUM",HBO.PLUS.HD1
+http://190.14.10.19:16000/play/a042/index.m3u8
+#EXTINF:-1 tvg-name="FX HD2" group-title="CINE PREMIUM",FX HD2
+http://38.199.5.160:8000/play/a07y/index.m3u8
+#EXTINF:-1 tvg-name="FX HD4" group-title="CINE PREMIUM",FX HD4
+http://181.78.12.119:16123/play/ch08/index.m3u8
+#EXTINF:-1 tvg-name="FX HD6" group-title="CINE PREMIUM",FX HD6
+http://38.199.5.160:8000/play/a07y/index.m3u8
+#EXTINF:-1 tvg-name="SPACE HD7" group-title="CINE PREMIUM",SPACE HD7
+http://191.97.59.33:8000/play/a07b/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL HD3" group-title="CINE PREMIUM",CINECANAL HD3
+http://181.176.155.7:8090/play/a1k4/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL HD5" group-title="CINE PREMIUM",CINECANAL HD5
+http://181.224.255.210:8001/play/a0ob/index.m3u8
+#EXTINF:-1 tvg-name="SONY HD1" group-title="CINE PREMIUM",SONY HD1
+http://181.176.155.7:8090/play/a1ck/index.m3u8
+#EXTINF:-1 tvg-id="Star Channel HD.cl" tvg-name="Star Channel (Panregional) HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/star-channel-lam.png" group-title="CINE PREMIUM",Star Channel (Panregional) HD
+http://179.1.110.145:9000/play/a07t/index.m3u8
+#EXTINF:-1 tvg-id="HBO HD.co" tvg-name="HBO HD (Panregional)" tvg-logo="https://raw.githubusercontent.com/JeanMercado2009/tv-logos/refs/heads/main/countries/argentina/hbo-ar.png" group-title="CINE PREMIUM",HBO HD (Panregional)
+http://190.60.59.67:8000/play/a094
+#EXTINF:-1 tvg-id="HBO Family.co" tvg-name="HBO FAMILY" tvg-logo="https://raw.githubusercontent.com/JeanMercado2009/tv-logos/refs/heads/main/countries/world-latin-america/hbo-family-lam.png" group-title="CINE PREMIUM",HBO FAMILY
+http://201.219.223.99:45000/play/a011
+#EXTINF:-1 tvg-id="Space.co" tvg-name="Space HD (Chile)" tvg-logo="https://raw.githubusercontent.com/JeanMercado2009/tv-logos/refs/heads/main/countries/world-latin-america/space-lam.png" group-title="CINE PREMIUM",Space HD (Chile)
+http://190.60.48.149:8000/play/SPACE
+#EXTINF:-1 tvg-id="WARNER_CL.cl" tvg-name="Warner Channel Chile" tvg-logo="https://raw.githubusercontent.com/JeanMercado2009/tv-logos/refs/heads/main/countries/world-latin-america/warner-channel-lam.png" group-title="CINE PREMIUM",Warner Channel Chile
+http://186.33.57.100:8000/play/a1ym
+#EXTINF:-1 tvg-id="WARNER_VE.ve" tvg-name="Warner Channel Venezuela" tvg-logo="https://raw.githubusercontent.com/JeanMercado2009/tv-logos/refs/heads/main/countries/world-latin-america/warner-channel-lam.png" group-title="CINE PREMIUM",Warner Channel Venezuela
+http://190.60.59.67:8000/play/a0g7
+#EXTINF:-1 tvg-id="Cinecanal.us@South" tvg-name="Cinecanal South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="CINE PREMIUM",Cinecanal South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8
+#EXTINF:-1 tvg-id="GoldenPremier2.mx@SD" tvg-name="Golden Premier 2 (1080p)" tvg-logo="https://i.imgur.com/GBlvQBI.png" group-title="CINE PREMIUM",Golden Premier 2 (1080p)
+http://200.57.28.141:8540/play/a0lo
+#EXTINF:-1 tvg-id="Cinecanal.us@Pacific" tvg-name="Cinecanal Pacific (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="CINE PREMIUM",Cinecanal Pacific (1080p)
+http://138.121.15.230:9002/CINECANAL/index.m3u8
+#EXTINF:-1 tvg-id="StarChannel.cl@SD" tvg-name="Star Channel (Chile) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="CINE PREMIUM",Star Channel (Chile) (720p)
+http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
+#EXTINF:-1 tvg-id="VClassicTV.cl@SD" tvg-name="V Classic TV (1080p)" tvg-logo="https://i.imgur.com/WIACJSy.png" group-title="Música",V Classic TV (1080p)
+http://186.148.196.100:8000/play/a02z
+#EXTINF:-1 tvg-id="StarChannel.co@SD" tvg-name="Star Channel (Colombia) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="CINE PREMIUM",Star Channel (Colombia) (1080p)
+http://190.61.47.54:8000/play/a035/index.m3u8
+#EXTINF:-1 tvg-id="WarnerChannel.us@Colombia" tvg-name="Warner Channel Colombia (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" group-title="CINE PREMIUM",Warner Channel Colombia (1080p)
+http://38.134.250.110:8000/play/a029/index.m3u8
+#EXTINF:-1 tvg-id="CineAdrenalina.us@SD" tvg-name="Cine Adrenalina" tvg-logo="https://i.imgur.com/njCKaMv.png" group-title="Pluto TV | Latino",Cine Adrenalina
+https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8
+#EXTINF:-1 tvg-id="CinePremiere.us@SD" tvg-name="Cine Premiere" tvg-logo="https://i.imgur.com/PdhWTO6.png" group-title="Pluto TV | Latino",Cine Premiere
+https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8
+#EXTINF:-1 tvg-id="CineSony.us@SD" tvg-name="Cine Sony (720p)" tvg-logo="https://i.imgur.com/bZWoDTg.png" group-title="CINE PREMIUM",Cine Sony (720p)
+http://186.148.196.82:8001/play/a0a4
+#EXTINF:-1 tvg-id="CinemaxLatinAmerica.us@SD" tvg-name="Cinemax Latin America (720p)" tvg-logo="https://i.imgur.com/cZWoJWD.png" group-title="CINE PREMIUM",Cinemax Latin America (720p)
+https://streaming.onnethn.com/CINEMAX/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 Latin America HD (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="CINE PREMIUM",HBO 2 Latin America HD (1080p)
+http://45.171.64.30:6060/play/a00i/index.m3u8
+#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="HBO Xtreme Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" group-title="CINE PREMIUM",HBO Xtreme Latin America
+http://181.78.61.202:8000/play/a02a
+#EXTINF:-1 tvg-id="MegaCineTV.do@HD" tvg-name="Mega Cine TV (1080p)" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/2893-294x165-FFFFFF.jpg" group-title="CINE PREMIUM",Mega Cine TV (1080p)
+https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
+#EXTINF:-1 tvg-id="Golden.mx@Panregional" tvg-name="Golden TV" tvg-logo="https://i.imgur.com/NNd1lYl.png" group-title="Cine / Películas",Golden TV
+https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8
+#EXTINF:-1 tvg-id="GrjngoWesternMovies.de@SD" tvg-name="Grjngo Western Movies" tvg-logo="https://i.imgur.com/wFqhK3p.png" group-title="Rakuten TV",Grjngo Western Movies
+https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="VClassicTV.cl@SD" tvg-name="V Classic TV" tvg-logo="https://i.imgur.com/WIACJSy.png" group-title="Música",V Classic TV
+https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8
+#EXTINF:-1 tvg-id="Cinecanal.us@Pacific" tvg-name="Cinecanal Pacific" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Cine / Películas",Cinecanal Pacific
+http://138.121.15.230:9002/CINECANAL/index.m3u8
+#EXTINF:-1 tvg-id="CinemaxLatinAmerica.us@HD" tvg-name="Cinemax Latin America HD" tvg-logo="https://i.imgur.com/cZWoJWD.png" group-title="Cine / Películas",Cinemax Latin America HD
+http://38.65.175.84:8000/play/a093/index.m3u8
+#EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 Latin America HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Cine / Películas",HBO 2 Latin America HD
+http://45.171.64.30:6060/play/a00i/index.m3u8
+#EXTINF:-1 tvg-id="Totalmusic80s.uk@HD" tvg-name="Totalmusic 80s" tvg-logo="https://static.elektamedia.com/ch/tmc_80s.png" group-title="Música",Totalmusic 80s
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="SonyChannel.ar@SD" tvg-name="Sony Channel (Argentina)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="CINE PREMIUM",Sony Channel (Argentina)
+http://138.121.15.230:9002/SONY/index.m3u8
+#EXTINF:-1 tvg-id="Space.ar@Panregional" tvg-name="Space" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" group-title="CINE PREMIUM",Space
+http://45.171.64.30:6060/play/a04n/index.m3u8
+#EXTINF:-1 tvg-name="0021 SPACE HD" group-title="CINE",0021 SPACE HD
+http://190.60.32.186:1010/play/a01l/index.m3u8
+#EXTINF:-1 tvg-name="0022 FX" group-title="CINE",0022 FX
+http://190.60.32.186:1010/play/a011/index.m3u8
+#EXTINF:-1 tvg-name="0023 CINECANAL" group-title="CINE",0023 CINECANAL
+http://190.60.32.186:1010/play/a00g/index.m3u8
+#EXTINF:-1 tvg-name="0025 CINEMAX" group-title="CINE",0025 CINEMAX
+http://190.60.32.186:1010/play/a00h/index.m3u8
+#EXTINF:-1 tvg-name="0027 SONY HD" group-title="CINE",0027 SONY HD
+http://190.60.32.186:1010/play/a01z/index.m3u8
+#EXTINF:-1 tvg-name="0032 WARNER CHANEL" group-title="CINE",0032 WARNER CHANEL
+http://190.60.32.186:1010/play/a01u/index.m3u8
+#EXTINF:-1 tvg-name="0034 GOLDEN HD" group-title="CINE",0034 GOLDEN HD
+http://190.60.32.186:1010/play/yuma0034/index.m3u8
+#EXTINF:-1 tvg-name="0035 GOLDEN EDGE" group-title="CINE",0035 GOLDEN EDGE
+http://190.60.32.186:1010/play/yuma0035/index.m3u8
+#EXTINF:-1 tvg-name="0043 CINE PREMIUM HD" group-title="CINE",0043 CINE PREMIUM HD
+http://190.60.32.186:1010/play/yuma0043/index.m3u8
+#EXTINF:-1 tvg-name="0044 CINE FAMILIAR" group-title="CINE",0044 CINE FAMILIAR
+http://190.60.32.186:1010/play/yuma0044/index.m3u8
+#EXTINF:-1 tvg-name="0045 AMC" group-title="CINE",0045 AMC
+http://190.60.32.186:1010/play/a008/index.m3u8
+#EXTINF:-1 tvg-name="054 - CINECANAL HD" group-title="CINE",054 - CINECANAL HD
+http://190.60.40.165:1010/play/yijj/index.m3u8
+#EXTINF:-1 tvg-name="055 - FX HD" group-title="CINE",055 - FX HD
+http://190.60.40.165:1010/play/4bdw/index.m3u8
+#EXTINF:-1 tvg-name="056 - GOLDEN HD" group-title="CINE",056 - GOLDEN HD
+http://190.60.40.165:1010/play/td68/index.m3u8
+#EXTINF:-1 tvg-name="059 - SPACE HD" group-title="CINE",059 - SPACE HD
+http://190.60.40.165:1010/play/496b/index.m3u8
+#EXTINF:-1 tvg-name="061 - WARNER CHANNEL HD" group-title="CINE",061 - WARNER CHANNEL HD
+http://190.60.40.165:1010/play/uy6q/index.m3u8
+#EXTINF:-1 tvg-name="065 - GOLDEN EDGE HD" group-title="CINE",065 - GOLDEN EDGE HD
+http://190.60.40.165:1010/play/7k41/index.m3u8
+#EXTINF:-1 tvg-name="068 - SONY MOVIES HD" group-title="CINE",068 - SONY MOVIES HD
+http://190.60.40.165:1010/play/i5d4/index.m3u8
+#EXTINF:-1 tvg-name="AMC" group-title="CINE",AMC
+http://181.78.74.226:45000/play/a06a
+#EXTINF:-1 tvg-name="AMC" group-title="CINE",AMC
+http://38.224.22.255:8000/play/a0ce/index.m3u8
+#EXTINF:-1 tvg-name="AMC" group-title="CINE",AMC
+http://38.224.22.255:8000/play/a01b/index.m3u8
+#EXTINF:-1 tvg-name="CANAL 106 FX HD" group-title="CINE",CANAL 106 FX HD
+http://45.5.118.152:8000/play/a0c8/index.m3u8
+#EXTINF:-1 tvg-name="CANAL 116 Multicinema" group-title="CINE",CANAL 116 Multicinema
+http://45.5.118.152:8000/play/a03r/index.m3u8
+#EXTINF:-1 tvg-name="CANAL 59 STAR CHANNEL HD" group-title="CINE",CANAL 59 STAR CHANNEL HD
+http://45.5.118.152:8000/play/a04m/index.m3u8
+#EXTINF:-1 tvg-name="CANAL 61 Golden" group-title="CINE",CANAL 61 Golden
+http://45.5.118.152:8000/play/a03p/index.m3u8
+#EXTINF:-1 tvg-name="CANAL 62 HBO HD" group-title="CINE",CANAL 62 HBO HD
+http://45.5.118.152:8000/play/a0bm/index.m3u8
+#EXTINF:-1 tvg-name="CANAL 63 SPACE" group-title="CINE",CANAL 63 SPACE
+http://45.5.118.152:8000/play/a01t/index.m3u8
+#EXTINF:-1 tvg-name="CANAL 69 Sony Movies HD" group-title="CINE",CANAL 69 Sony Movies HD
+http://45.5.118.152:8000/play/a02m/index.m3u8
+#EXTINF:-1 tvg-name="CANAL 73 CINECANAL HD" group-title="CINE",CANAL 73 CINECANAL HD
+http://45.5.118.152:8000/play/a04p/index.m3u8
+#EXTINF:-1 tvg-name="CINE FAMILIAR" group-title="CINE",CINE FAMILIAR
+http://181.78.8.199:8000/play/a09p/index.m3u8
+#EXTINF:-1 tvg-name="CINE INFANTIL" group-title="CINE",CINE INFANTIL
+http://181.78.8.199:8000/play/a09o/index.m3u8
+#EXTINF:-1 tvg-name="CINE PREMIUN" group-title="CINE",CINE PREMIUN
+http://181.78.8.199:8000/play/a09q/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL..uy" group-title="CINE",CINECANAL..uy
+http://181.225.73.159:8000/play/a025/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL..uy" group-title="CINE",CINECANAL..uy
+http://181.78.8.199:8000/play/a0bz/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL..uy" group-title="CINE",CINECANAL..uy
+http://181.78.79.131:8000/play/a0pp
+#EXTINF:-1 tvg-name="CINECANAL..uy" group-title="CINE",CINECANAL..uy
+http://45.186.254.75:8000/play/a083/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL..uy" group-title="CINE",CINECANAL..uy
+http://190.60.52.28:45000/play/a0bh/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL..uy" group-title="CINE",CINECANAL..uy
+http://181.78.74.226:45000/play/a008
+#EXTINF:-1 tvg-name="CINECANAL..uy" group-title="CINE",CINECANAL..uy
+http://181.78.73.153:8000/play/a004/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL..uy" group-title="CINE",CINECANAL..uy
+http://38.224.22.255:8000/play/a02s/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL..uy" group-title="CINE",CINECANAL..uy
+http://38.224.22.255:8000/play/a0al/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL.HD..uy" group-title="CINE",CINECANAL.HD..uy
+http://181.78.8.199:8000/play/a094/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL.HD..uy" group-title="CINE",CINECANAL.HD..uy
+http://181.78.82.130:8000/play/a0lv/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL.HD..uy" group-title="CINE",CINECANAL.HD..uy
+http://45.173.12.70:8000/play/a057
+#EXTINF:-1 tvg-name="CINECANAL.HD..uy" group-title="CINE",CINECANAL.HD..uy
+http://190.60.40.165:1010/play/a0em/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL.HD..uy" group-title="CINE",CINECANAL.HD..uy
+http://45.173.12.70:8000/play/a057
+#EXTINF:-1 tvg-name="CINECANAL.HD..uy" group-title="CINE",CINECANAL.HD..uy
+http://190.60.52.28:45000/play/a0aj/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL.HD..uy" group-title="CINE",CINECANAL.HD..uy
+http://190.61.43.126:45000/play/a07r/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL.HD..uy" group-title="CINE",CINECANAL.HD..uy
+http://190.61.43.124:45000/play/a07r/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL.HD..uy" group-title="CINE",CINECANAL.HD..uy
+http://190.61.43.117:45000/play/a07r/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL.HD..uy" group-title="CINE",CINECANAL.HD..uy
+http://190.61.43.121:45000/play/a07r/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL.HD..uy" group-title="CINE",CINECANAL.HD..uy
+http://181.78.73.153:8000/play/a0au/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL.HD..uy" group-title="CINE",CINECANAL.HD..uy
+http://181.79.91.230:45000/play/a07r/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL.HD..uy" group-title="CINE",CINECANAL.HD..uy
+http://181.79.91.233:45000/play/a07r/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL.HD..uy" group-title="CINE",CINECANAL.HD..uy
+http://38.224.22.255:8000/play/a07d/index.m3u8
+#EXTINF:-1 tvg-name="CINECANAL.HD..uy" group-title="CINE",CINECANAL.HD..uy
+http://38.224.22.255:8000/play/a0ar/index.m3u8
+#EXTINF:-1 tvg-name="CINEMAX AAC" group-title="CINE",CINEMAX AAC
+http://190.60.52.28:45000/play/a0g3/index.m3u8
+#EXTINF:-1 tvg-name="Canal.Multipremier.cl" group-title="CINE",Canal.Multipremier.cl
+http://45.5.118.152:8000/play/a096/index.m3u8
+#EXTINF:-1 tvg-name="Cine Familiar HD" group-title="CINE",Cine Familiar HD
+http://181.78.82.130:8000/play/a0ro/index.m3u8
+#EXTINF:-1 tvg-name="Cinecanal.co" group-title="CINE",Cinecanal.co
+http://190.61.43.126:45000/play/a0b9/index.m3u8
+#EXTINF:-1 tvg-name="Cinecanal.co" group-title="CINE",Cinecanal.co
+http://190.61.43.124:45000/play/a0b9/index.m3u8
+#EXTINF:-1 tvg-name="Cinecanal.co" group-title="CINE",Cinecanal.co
+http://190.61.43.117:45000/play/a0b9/index.m3u8
+#EXTINF:-1 tvg-name="Cinecanal.co" group-title="CINE",Cinecanal.co
+http://190.61.43.121:45000/play/a0b9/index.m3u8
+#EXTINF:-1 tvg-name="Cinecanal.co" group-title="CINE",Cinecanal.co
+http://181.79.91.230:45000/play/a0b9/index.m3u8
+#EXTINF:-1 tvg-name="Cinecanal.co" group-title="CINE",Cinecanal.co
+http://181.79.91.233:45000/play/a0b9/index.m3u8
+#EXTINF:-1 tvg-name="FX" group-title="CINE",FX
+http://181.225.73.159:8000/play/a04p/index.m3u8
+#EXTINF:-1 tvg-name="FX" group-title="CINE",FX
+http://181.78.8.199:8000/play/a0ds/index.m3u8
+#EXTINF:-1 tvg-name="FX" group-title="CINE",FX
+http://190.60.52.28:45000/play/a0cd/index.m3u8
+#EXTINF:-1 tvg-name="FX" group-title="CINE",FX
+http://181.78.74.226:45000/play/a032
+#EXTINF:-1 tvg-name="FX" group-title="CINE",FX
+http://181.78.73.153:8000/play/a02v/index.m3u8
+#EXTINF:-1 tvg-name="FX" group-title="CINE",FX
+http://38.224.22.255:8000/play/a01q/index.m3u8
+#EXTINF:-1 tvg-name="FX HD" group-title="CINE",FX HD
+http://181.78.82.130:8000/play/a0ef/index.m3u8
+#EXTINF:-1 tvg-name="FX HD" group-title="CINE",FX HD
+http://45.173.12.70:8000/play/a05h
+#EXTINF:-1 tvg-name="FX HD" group-title="CINE",FX HD
+http://45.186.254.75:8000/play/a0ft/index.m3u8
+#EXTINF:-1 tvg-name="FX HD" group-title="CINE",FX HD
+http://190.60.40.165:1010/play/a0i4/index.m3u8
+#EXTINF:-1 tvg-name="FX HD" group-title="CINE",FX HD
+http://45.173.12.70:8000/play/a05h
+#EXTINF:-1 tvg-name="FX HD" group-title="CINE",FX HD
+http://190.60.52.28:45000/play/a0at/index.m3u8
+#EXTINF:-1 tvg-name="FX HD" group-title="CINE",FX HD
+http://190.61.43.126:45000/play/a01k/index.m3u8
+#EXTINF:-1 tvg-name="FX HD" group-title="CINE",FX HD
+http://190.61.43.124:45000/play/a01k/index.m3u8
+#EXTINF:-1 tvg-name="FX HD" group-title="CINE",FX HD
+http://190.61.43.117:45000/play/a01k/index.m3u8
+#EXTINF:-1 tvg-name="FX HD" group-title="CINE",FX HD
+http://190.61.43.121:45000/play/a01k/index.m3u8
+#EXTINF:-1 tvg-name="FX HD" group-title="CINE",FX HD
+http://181.78.73.153:8000/play/a0b4/index.m3u8
+#EXTINF:-1 tvg-name="FX HD" group-title="CINE",FX HD
+http://181.79.91.230:45000/play/a01k/index.m3u8
+#EXTINF:-1 tvg-name="FX HD" group-title="CINE",FX HD
+http://181.79.91.233:45000/play/a01k/index.m3u8
+#EXTINF:-1 tvg-name="FX HD" group-title="CINE",FX HD
+http://38.224.22.255:8000/play/a0b1/index.m3u8
+#EXTINF:-1 tvg-name="FX HD" group-title="CINE",FX HD
+http://38.224.22.255:8000/play/a039/index.m3u8
+#EXTINF:-1 tvg-name="GOLDEN (PRINCIPAL)" group-title="CINE",GOLDEN (PRINCIPAL)
+http://181.78.8.199:8000/play/a0km/index.m3u8
+#EXTINF:-1 tvg-name="GOLDEN EDGE" group-title="CINE",GOLDEN EDGE
+http://181.78.8.199:8000/play/a0ab/index.m3u8
+#EXTINF:-1 tvg-name="GOLDEN.HD.uy" group-title="CINE",GOLDEN.HD.uy
+http://181.78.82.130:8000/play/a0nj/index.m3u8
+#EXTINF:-1 tvg-name="GOLDEN.HD.uy" group-title="CINE",GOLDEN.HD.uy
+http://45.173.12.70:8000/play/a0ch
+#EXTINF:-1 tvg-name="GOLDEN.HD.uy" group-title="CINE",GOLDEN.HD.uy
+http://45.186.254.75:8000/play/a034/index.m3u8
+#EXTINF:-1 tvg-name="GOLDEN.HD.uy" group-title="CINE",GOLDEN.HD.uy
+http://190.60.40.165:1010/play/a0ce/index.m3u8
+#EXTINF:-1 tvg-name="GOLDEN.HD.uy" group-title="CINE",GOLDEN.HD.uy
+http://45.173.12.70:8000/play/a0ch
+#EXTINF:-1 tvg-name="GOLDEN.HD.uy" group-title="CINE",GOLDEN.HD.uy
+http://190.60.52.28:45000/play/a0b3/index.m3u8
+#EXTINF:-1 tvg-name="GOLDEN.HD.uy" group-title="CINE",GOLDEN.HD.uy
+http://190.61.43.126:45000/play/a0c1/index.m3u8
+#EXTINF:-1 tvg-name="GOLDEN.HD.uy" group-title="CINE",GOLDEN.HD.uy
+http://190.61.43.124:45000/play/a0c1/index.m3u8
+#EXTINF:-1 tvg-name="GOLDEN.HD.uy" group-title="CINE",GOLDEN.HD.uy
+http://190.61.43.117:45000/play/a0c1/index.m3u8
+#EXTINF:-1 tvg-name="GOLDEN.HD.uy" group-title="CINE",GOLDEN.HD.uy
+http://190.61.43.121:45000/play/a0c1/index.m3u8
+#EXTINF:-1 tvg-name="GOLDEN.HD.uy" group-title="CINE",GOLDEN.HD.uy
+http://181.79.91.230:45000/play/a0c1/index.m3u8
+#EXTINF:-1 tvg-name="GOLDEN.HD.uy" group-title="CINE",GOLDEN.HD.uy
+http://181.79.91.233:45000/play/a0c1/index.m3u8
+#EXTINF:-1 tvg-name="GOLDEN.PREMIER.HD..uy" group-title="CINE",GOLDEN.PREMIER.HD..uy
+http://38.224.22.255:8000/play/a00r/index.m3u8
+#EXTINF:-1 tvg-name="GOLDEN.PREMIER.HD..uy" group-title="CINE",GOLDEN.PREMIER.HD..uy
+http://38.224.22.255:8000/play/a00q/index.m3u8
+#EXTINF:-1 tvg-name="Golden" group-title="CINE",Golden
+http://181.78.8.199:8000/play/a0cj/index.m3u8
+#EXTINF:-1 tvg-name="Golden" group-title="CINE",Golden
+http://45.186.254.75:8000/play/a0dg/index.m3u8
+#EXTINF:-1 tvg-name="Golden" group-title="CINE",Golden
+http://38.224.22.255:8000/play/a024/index.m3u8
+#EXTINF:-1 tvg-name="Golden Edge" group-title="CINE",Golden Edge
+http://181.78.82.130:8000/play/a0nq/index.m3u8
+#EXTINF:-1 tvg-name="Golden Edge" group-title="CINE",Golden Edge
+http://45.173.12.70:8000/play/a0d3
+#EXTINF:-1 tvg-name="Golden Edge" group-title="CINE",Golden Edge
+http://45.186.254.75:8000/play/a03i/index.m3u8
+#EXTINF:-1 tvg-name="Golden Edge" group-title="CINE",Golden Edge
+http://190.60.40.165:1010/play/a0e5/index.m3u8
+#EXTINF:-1 tvg-name="Golden Edge" group-title="CINE",Golden Edge
+http://45.173.12.70:8000/play/a0d3
+#EXTINF:-1 tvg-name="Golden Edge" group-title="CINE",Golden Edge
+http://190.61.43.126:45000/play/a0c2/index.m3u8
+#EXTINF:-1 tvg-name="Golden Edge" group-title="CINE",Golden Edge
+http://190.61.43.124:45000/play/a0c2/index.m3u8
+#EXTINF:-1 tvg-name="Golden Edge" group-title="CINE",Golden Edge
+http://190.61.43.117:45000/play/a0c2/index.m3u8
+#EXTINF:-1 tvg-name="Golden Edge" group-title="CINE",Golden Edge
+http://190.61.43.121:45000/play/a0c2/index.m3u8
+#EXTINF:-1 tvg-name="Golden Edge" group-title="CINE",Golden Edge
+http://181.79.91.230:45000/play/a0c2/index.m3u8
+#EXTINF:-1 tvg-name="Golden Edge" group-title="CINE",Golden Edge
+http://181.79.91.233:45000/play/a0c2/index.m3u8
+#EXTINF:-1 tvg-name="Goldenedge" group-title="CINE",Goldenedge
+http://181.78.8.199:8000/play/a0ck/index.m3u8
+#EXTINF:-1 tvg-name="HBO" group-title="CINE",HBO
+http://181.225.73.159:8000/play/a0br/index.m3u8
+#EXTINF:-1 tvg-name="HBO" group-title="CINE",HBO
+http://45.186.254.75:8000/play/a0cl/index.m3u8
+#EXTINF:-1 tvg-name="HBO" group-title="CINE",HBO
+http://181.78.74.226:45000/play/a02x
+#EXTINF:-1 tvg-name="HBO" group-title="CINE",HBO
+http://181.78.73.153:8000/play/a02q/index.m3u8
+#EXTINF:-1 tvg-name="HBO 2" group-title="CINE",HBO 2
+http://181.225.73.159:8000/play/a0bn/index.m3u8
+#EXTINF:-1 tvg-name="HBO 2" group-title="CINE",HBO 2
+http://181.78.74.226:45000/play/a00z
+#EXTINF:-1 tvg-name="HBO 2" group-title="CINE",HBO 2
+http://181.78.73.153:8000/play/a00t/index.m3u8
+#EXTINF:-1 tvg-name="HBO Mundi" group-title="CINE",HBO Mundi
+http://45.173.12.70:8000/play/a0g0
+#EXTINF:-1 tvg-name="HBO Mundi" group-title="CINE",HBO Mundi
+http://45.186.254.75:8000/play/a0bn/index.m3u8
+#EXTINF:-1 tvg-name="HBO Mundi" group-title="CINE",HBO Mundi
+http://45.173.12.70:8000/play/a0g0
+#EXTINF:-1 tvg-name="HBO.POP.HD..uy" group-title="CINE",HBO.POP.HD..uy
+http://181.78.82.130:8000/play/a0ec/index.m3u8
+#EXTINF:-1 tvg-name="HBO.POP.HD..uy" group-title="CINE",HBO.POP.HD..uy
+http://45.173.12.70:8000/play/a04q
+#EXTINF:-1 tvg-name="HBO.POP.HD..uy" group-title="CINE",HBO.POP.HD..uy
+http://45.186.254.75:8000/play/a0cm/index.m3u8
+#EXTINF:-1 tvg-name="HBO.POP.HD..uy" group-title="CINE",HBO.POP.HD..uy
+http://190.60.40.165:1010/play/a0n1/index.m3u8
+#EXTINF:-1 tvg-name="HBO.POP.HD..uy" group-title="CINE",HBO.POP.HD..uy
+http://45.173.12.70:8000/play/a04q
+#EXTINF:-1 tvg-name="HBO.POP.HD..uy" group-title="CINE",HBO.POP.HD..uy
+http://38.224.22.255:8000/play/a0bh/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://181.225.73.159:8000/play/a0bp/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://181.78.79.131:8000/play/a0qy
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://45.173.12.70:8000/play/a04w
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://45.186.254.75:8000/play/a05d/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://190.60.40.165:1010/play/a0n3/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://45.173.12.70:8000/play/a04w
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://190.60.52.28:45000/play/a0dw/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://190.61.43.126:45000/play/a086/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://190.61.43.126:45000/play/a05u/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://190.61.43.124:45000/play/a086/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://190.61.43.124:45000/play/a05u/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://190.61.43.117:45000/play/a086/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://190.61.43.117:45000/play/a05u/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://190.61.43.121:45000/play/a086/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://190.61.43.121:45000/play/a05u/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://181.78.74.226:45000/play/a011
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://181.78.73.153:8000/play/a00v/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://181.79.91.230:45000/play/a086/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://181.79.91.230:45000/play/a05u/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://181.79.91.233:45000/play/a086/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://181.79.91.233:45000/play/a05u/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.HD..uy" group-title="CINE",HBO.XTREME.HD..uy
+http://38.224.22.255:8000/play/a0bs/index.m3u8
+#EXTINF:-1 tvg-name="HBO.XTREME.co" group-title="CINE",HBO.XTREME.co
+http://38.224.22.255:8000/play/a05k/index.m3u8
+#EXTINF:-1 tvg-name="IPTV|CINE INFANTIL" group-title="CINE",IPTV|CINE INFANTIL
+http://181.78.74.226:45000/play/a03w
+#EXTINF:-1 tvg-name="IPTV|CINE PREMIUN" group-title="CINE",IPTV|CINE PREMIUN
+http://181.78.74.226:45000/play/a03x
+#EXTINF:-1 tvg-name="IPTV|GOLDEN" group-title="CINE",IPTV|GOLDEN
+http://181.78.74.226:45000/play/a04c
+#EXTINF:-1 tvg-name="Multicinema" group-title="CINE",Multicinema
+http://38.224.22.255:8000/play/a026/index.m3u8
+#EXTINF:-1 tvg-name="Multipremier" group-title="CINE",Multipremier
+http://38.224.22.255:8000/play/a02o/index.m3u8
+#EXTINF:-1 tvg-name="PARAMOUNT HD PARA TRANSCODIFICAR" group-title="CINE",PARAMOUNT HD PARA TRANSCODIFICAR
+http://181.78.8.199:8000/play/a06u/index.m3u8
+#EXTINF:-1 tvg-name="SONY" group-title="CINE",SONY
+http://38.224.22.255:8000/play/a070/index.m3u8
+#EXTINF:-1 tvg-name="SONY CHANNEL" group-title="CINE",SONY CHANNEL
+http://181.78.8.199:8000/play/a0e6/index.m3u8
+#EXTINF:-1 tvg-name="SONY CHANNEL" group-title="CINE",SONY CHANNEL
+http://181.78.8.199:8000/play/a0ao/index.m3u8
+#EXTINF:-1 tvg-name="SONY CHANNEL (PRINCIPAL)" group-title="CINE",SONY CHANNEL (PRINCIPAL)
+http://181.78.8.199:8000/play/a0k6/index.m3u8
+#EXTINF:-1 tvg-name="SONY HD ACC" group-title="CINE",SONY HD ACC
+http://190.60.52.28:45000/play/a0gf/index.m3u8
+#EXTINF:-1 tvg-name="SONY MUVIES" group-title="CINE",SONY MUVIES
+http://181.78.8.199:8000/play/a0ap/index.m3u8
+#EXTINF:-1 tvg-name="SONY MUVIES" group-title="CINE",SONY MUVIES
+http://181.78.8.199:8000/play/a0e7/index.m3u8
+#EXTINF:-1 tvg-name="SONY.HD.uy" group-title="CINE",SONY.HD.uy
+http://181.78.82.130:8000/play/a0lx/index.m3u8
+#EXTINF:-1 tvg-name="SONY.HD.uy" group-title="CINE",SONY.HD.uy
+http://45.173.12.70:8000/play/a059
+#EXTINF:-1 tvg-name="SONY.HD.uy" group-title="CINE",SONY.HD.uy
+http://190.60.40.165:1010/play/a0hw/index.m3u8
+#EXTINF:-1 tvg-name="SONY.HD.uy" group-title="CINE",SONY.HD.uy
+http://45.173.12.70:8000/play/a059
+#EXTINF:-1 tvg-name="SONY.HD.uy" group-title="CINE",SONY.HD.uy
+http://190.60.52.28:45000/play/a0al/index.m3u8
+#EXTINF:-1 tvg-name="SONY.HD.uy" group-title="CINE",SONY.HD.uy
+http://190.61.43.126:45000/play/a099/index.m3u8
+#EXTINF:-1 tvg-name="SONY.HD.uy" group-title="CINE",SONY.HD.uy
+http://190.61.43.124:45000/play/a099/index.m3u8
+#EXTINF:-1 tvg-name="SONY.HD.uy" group-title="CINE",SONY.HD.uy
+http://190.61.43.117:45000/play/a099/index.m3u8
+#EXTINF:-1 tvg-name="SONY.HD.uy" group-title="CINE",SONY.HD.uy
+http://190.61.43.121:45000/play/a099/index.m3u8
+#EXTINF:-1 tvg-name="SONY.HD.uy" group-title="CINE",SONY.HD.uy
+http://181.78.73.153:8000/play/a0ax/index.m3u8
+#EXTINF:-1 tvg-name="SONY.HD.uy" group-title="CINE",SONY.HD.uy
+http://181.79.91.230:45000/play/a099/index.m3u8
+#EXTINF:-1 tvg-name="SONY.HD.uy" group-title="CINE",SONY.HD.uy
+http://181.79.91.233:45000/play/a099/index.m3u8
+#EXTINF:-1 tvg-name="SONY.HD.uy" group-title="CINE",SONY.HD.uy
+http://38.224.22.255:8000/play/a07c/index.m3u8
+#EXTINF:-1 tvg-name="SONY.HD.uy" group-title="CINE",SONY.HD.uy
+http://38.224.22.255:8000/play/a0au/index.m3u8
+#EXTINF:-1 tvg-name="SONY.MOVIES.HD..uy" group-title="CINE",SONY.MOVIES.HD..uy
+http://38.224.22.255:8000/play/a03b/index.m3u8
+#EXTINF:-1 tvg-name="SPACE" group-title="CINE",SPACE
+http://38.224.22.255:8000/play/a00z/index.m3u8
+#EXTINF:-1 tvg-name="SPACE SRT EN" group-title="CINE",SPACE SRT EN
+http://181.78.8.199:8000/play/a096/index.m3u8
+#EXTINF:-1 tvg-name="SPACE.HD.uy" group-title="CINE",SPACE.HD.uy
+http://181.78.82.130:8000/play/a0e6/index.m3u8
+#EXTINF:-1 tvg-name="SPACE.HD.uy" group-title="CINE",SPACE.HD.uy
+http://181.78.79.131:8000/play/a0q2
+#EXTINF:-1 tvg-name="SPACE.HD.uy" group-title="CINE",SPACE.HD.uy
+http://45.173.12.70:8000/play/a05d
+#EXTINF:-1 tvg-name="SPACE.HD.uy" group-title="CINE",SPACE.HD.uy
+http://45.186.254.75:8000/play/a013/index.m3u8
+#EXTINF:-1 tvg-name="SPACE.HD.uy" group-title="CINE",SPACE.HD.uy
+http://190.60.40.165:1010/play/a0i0/index.m3u8
+#EXTINF:-1 tvg-name="SPACE.HD.uy" group-title="CINE",SPACE.HD.uy
+http://45.173.12.70:8000/play/a05d
+#EXTINF:-1 tvg-name="SPACE.HD.uy" group-title="CINE",SPACE.HD.uy
+http://190.60.52.28:45000/play/a0ap/index.m3u8
+#EXTINF:-1 tvg-name="SPACE.HD.uy" group-title="CINE",SPACE.HD.uy
+http://190.61.43.126:45000/play/a09c/index.m3u8
+#EXTINF:-1 tvg-name="SPACE.HD.uy" group-title="CINE",SPACE.HD.uy
+http://190.61.43.124:45000/play/a09c/index.m3u8
+#EXTINF:-1 tvg-name="SPACE.HD.uy" group-title="CINE",SPACE.HD.uy
+http://190.61.43.117:45000/play/a09c/index.m3u8
+#EXTINF:-1 tvg-name="SPACE.HD.uy" group-title="CINE",SPACE.HD.uy
+http://190.61.43.121:45000/play/a09c/index.m3u8
+#EXTINF:-1 tvg-name="SPACE.HD.uy" group-title="CINE",SPACE.HD.uy
+http://181.78.73.153:8000/play/a0b1/index.m3u8
+#EXTINF:-1 tvg-name="SPACE.HD.uy" group-title="CINE",SPACE.HD.uy
+http://181.79.91.230:45000/play/a09c/index.m3u8
+#EXTINF:-1 tvg-name="SPACE.HD.uy" group-title="CINE",SPACE.HD.uy
+http://181.79.91.233:45000/play/a09c/index.m3u8
+#EXTINF:-1 tvg-name="SPACE.HD.uy" group-title="CINE",SPACE.HD.uy
+http://38.224.22.255:8000/play/a02x/index.m3u8
+#EXTINF:-1 tvg-name="SPACE.HD.uy" group-title="CINE",SPACE.HD.uy
+http://38.224.22.255:8000/play/a0ay/index.m3u8
+#EXTINF:-1 tvg-name="Sony" group-title="CINE",Sony
+http://181.225.73.159:8000/play/a035/index.m3u8
+#EXTINF:-1 tvg-name="Sony" group-title="CINE",Sony
+http://45.186.254.75:8000/play/a0b7/index.m3u8
+#EXTINF:-1 tvg-name="Sony" group-title="CINE",Sony
+http://190.60.52.28:45000/play/a0ca/index.m3u8
+#EXTINF:-1 tvg-name="Sony" group-title="CINE",Sony
+http://181.78.74.226:45000/play/a02z
+#EXTINF:-1 tvg-name="Sony" group-title="CINE",Sony
+http://181.78.73.153:8000/play/a02s/index.m3u8
+#EXTINF:-1 tvg-name="Space" group-title="CINE",Space
+http://181.225.73.159:8000/play/a037/index.m3u8
+#EXTINF:-1 tvg-name="Space" group-title="CINE",Space
+http://190.60.52.28:45000/play/a0cc/index.m3u8
+#EXTINF:-1 tvg-name="Space" group-title="CINE",Space
+http://181.78.74.226:45000/play/a031
+#EXTINF:-1 tvg-name="Space" group-title="CINE",Space
+http://181.78.73.153:8000/play/a07u/index.m3u8
+#EXTINF:-1 tvg-name="WARNER" group-title="CINE",WARNER
+http://181.78.8.199:8000/play/a0ia/index.m3u8
+#EXTINF:-1 tvg-name="Warner" group-title="CINE",Warner
+http://181.225.73.159:8000/play/a01h/index.m3u8
+#EXTINF:-1 tvg-name="Warner" group-title="CINE",Warner
+http://181.78.82.130:8000/play/a0oq/index.m3u8
+#EXTINF:-1 tvg-name="Warner" group-title="CINE",Warner
+http://181.78.79.131:8000/play/a0sz
+#EXTINF:-1 tvg-name="Warner" group-title="CINE",Warner
+http://190.60.52.28:45000/play/a0d4/index.m3u8
+#EXTINF:-1 tvg-name="Warner" group-title="CINE",Warner
+http://181.78.74.226:45000/play/a01e
+#EXTINF:-1 tvg-name="Warner" group-title="CINE",Warner
+http://181.78.73.153:8000/play/a018/index.m3u8
+#EXTINF:-1 tvg-name="Warner" group-title="CINE",Warner
+http://38.224.22.255:8000/play/a071/index.m3u8
+#EXTINF:-1 tvg-name="Warner.Channel.co" group-title="CINE",Warner.Channel.co
+http://45.186.254.75:8000/play/a012/index.m3u8
+#EXTINF:-1 tvg-name="Warner.Channel.co" group-title="CINE",Warner.Channel.co
+http://190.60.52.28:45000/play/a0am/index.m3u8
+#EXTINF:-1 tvg-name="Warner.Channel.co" group-title="CINE",Warner.Channel.co
+http://190.61.43.126:45000/play/a09a/index.m3u8
+#EXTINF:-1 tvg-name="Warner.Channel.co" group-title="CINE",Warner.Channel.co
+http://190.61.43.124:45000/play/a09a/index.m3u8
+#EXTINF:-1 tvg-name="Warner.Channel.co" group-title="CINE",Warner.Channel.co
+http://190.61.43.117:45000/play/a09a/index.m3u8
+#EXTINF:-1 tvg-name="Warner.Channel.co" group-title="CINE",Warner.Channel.co
+http://190.61.43.121:45000/play/a09a/index.m3u8
+#EXTINF:-1 tvg-name="Warner.Channel.co" group-title="CINE",Warner.Channel.co
+http://181.79.91.230:45000/play/a09a/index.m3u8
+#EXTINF:-1 tvg-name="Warner.Channel.co" group-title="CINE",Warner.Channel.co
+http://181.79.91.233:45000/play/a09a/index.m3u8
+#EXTINF:-1 tvg-name="warner" group-title="CINE",warner
+http://181.78.8.199:8000/play/a0cb/index.m3u8
+#EXTINF:-1 tvg-name="FMH MOVIES" group-title="Cine / Películas",FMH MOVIES
+http://45.186.254.75:8000/play/a07j/index.m3u8
 
